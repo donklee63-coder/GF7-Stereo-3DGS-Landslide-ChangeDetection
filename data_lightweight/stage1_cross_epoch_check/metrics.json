@@ -1,0 +1,286 @@
+{
+  "horizontal": {
+    "BWD": {
+      "fit_blocks": [
+        "02",
+        "20",
+        "42"
+      ],
+      "holdout_blocks": [
+        "12",
+        "21",
+        "30",
+        "32"
+      ],
+      "dropped_within_12m": [
+        21
+      ],
+      "pinhole": {
+        "fit_count": 6,
+        "add_to_T1_E_N": [
+          -224.92589950561523,
+          79.82305908203125
+        ],
+        "fit_corrected": {
+          "n": 6,
+          "median_E": 0.0,
+          "median_N": 0.0,
+          "rmse": 4.633214429801228,
+          "p95": 8.628288549904633
+        },
+        "holdout_before": {
+          "n": 10,
+          "median_E": -229.00924682617188,
+          "median_N": 82.93887329101562,
+          "rmse": 241.15245039238388,
+          "p95": 246.62318604967487
+        },
+        "holdout_after": {
+          "n": 10,
+          "median_E": -4.083347320556641,
+          "median_N": 3.115814208984375,
+          "rmse": 9.256687475543766,
+          "p95": 14.905223767871398
+        }
+      },
+      "rpc": {
+        "fit_count": 6,
+        "add_to_T1_E_N": [
+          -221.48321275527059,
+          85.54472536323547
+        ],
+        "fit_corrected": {
+          "n": 6,
+          "median_E": 0.0,
+          "median_N": 0.0,
+          "rmse": 4.0207201024373145,
+          "p95": 7.419794189913139
+        },
+        "holdout_before": {
+          "n": 10,
+          "median_E": -227.16479380667423,
+          "median_N": 88.84526116940344,
+          "rmse": 241.1240005334074,
+          "p95": 246.42398788500128
+        },
+        "holdout_after": {
+          "n": 10,
+          "median_E": -5.68158105140364,
+          "median_N": 3.3005358061679715,
+          "rmse": 9.72466309011299,
+          "p95": 14.726506847837834
+        }
+      }
+    },
+    "FWD": {
+      "fit_blocks": [
+        "20",
+        "31",
+        "40",
+        "42"
+      ],
+      "holdout_blocks": [
+        "10",
+        "21",
+        "30"
+      ],
+      "dropped_within_12m": [
+        6,
+        67,
+        132,
+        133
+      ],
+      "pinhole": {
+        "fit_count": 7,
+        "add_to_T1_E_N": [
+          -77.68759155273438,
+          -323.05621337890625
+        ],
+        "fit_corrected": {
+          "n": 7,
+          "median_E": 0.0,
+          "median_N": 0.0,
+          "rmse": 25.90803479162297,
+          "p95": 50.82049648526082
+        },
+        "holdout_before": {
+          "n": 8,
+          "median_E": -82.58003997802734,
+          "median_N": -329.8690948486328,
+          "rmse": 316.8279856805079,
+          "p95": 347.46912380907963
+        },
+        "holdout_after": {
+          "n": 8,
+          "median_E": -4.892448425292969,
+          "median_N": -6.8128814697265625,
+          "rmse": 44.24038195746272,
+          "p95": 78.19198130186896
+        }
+      },
+      "rpc": {
+        "fit_count": 7,
+        "add_to_T1_E_N": [
+          -85.84377659549216,
+          -322.4999266929135
+        ],
+        "fit_corrected": {
+          "n": 7,
+          "median_E": 0.0,
+          "median_N": 0.0,
+          "rmse": 26.405065948291085,
+          "p95": 51.94347273509675
+        },
+        "holdout_before": {
+          "n": 8,
+          "median_E": -89.75981656891639,
+          "median_N": -328.4919525067571,
+          "rmse": 317.4657119015223,
+          "p95": 348.8520395705786
+        },
+        "holdout_after": {
+          "n": 8,
+          "median_E": -3.916039973424226,
+          "median_N": -5.992025813843611,
+          "rmse": 45.05399668234154,
+          "p95": 79.87378893912904
+        }
+      }
+    }
+  },
+  "vertical_independent_change_at_common_grid": {
+    "stable_candidate_cells": 2421,
+    "N": 555,
+    "blocks": [
+      "10",
+      "12",
+      "21",
+      "30",
+      "32"
+    ],
+    "median_T2_minus_T1_m": -1.707275390625,
+    "NMAD_m": 6.449816748046874,
+    "p95_abs_m": 13.611596679687498,
+    "cell_size_m": 1.953125
+  },
+  "grid": {
+    "bounds": [
+      216201.31199540535,
+      3431030.0910326657,
+      217201.31199540535,
+      3432030.0910326657
+    ],
+    "crs": "EPSG:32648",
+    "resolution_m": 1,
+    "dem": "reproduction/outputs/gf7_t2_tieba_dsm_laz_v3_2026-11-24/reference/ref_dem_ellipsoid_utm_t2_full_v3.tif",
+    "views": {
+      "T1_FWDPAN": {
+        "image": "reproduction/inputs/mini/core_area/T1_FWDPAN.tif",
+        "rpc": "reproduction/inputs/mini/core_asp/rpc_cameras/T1_FWDPAN.xml",
+        "same_pinhole_in_both_pipelines": true,
+        "source_pixel_model_approx_p50": 13.70655266436598,
+        "source_pixel_model_approx_p95": 22.624188842815244,
+        "source_pixel_model_approx_max": 28.017186726433447,
+        "rpc_fit_log_validation": {
+          "n_points": 196,
+          "median_px": 0.2122938660747654,
+          "p95_px": 0.47560940025850174,
+          "max_px": 0.5569563624467769
+        },
+        "ortho_finite_fraction": 1.0,
+        "dn_percentiles": [
+          222.28793212890625,
+          246.59856262207032,
+          263.4817657470703,
+          297.10848236083984,
+          343.9282531738281,
+          411.56982421875,
+          503.1322570800781,
+          564.988507080078,
+          842.3673950195315
+        ]
+      },
+      "T1_BWDPAN": {
+        "image": "reproduction/inputs/mini/core_area/T1_BWDPAN.tif",
+        "rpc": "reproduction/inputs/mini/core_asp/rpc_cameras/T1_BWDPAN.xml",
+        "same_pinhole_in_both_pipelines": true,
+        "source_pixel_model_approx_p50": 16.41968263160351,
+        "source_pixel_model_approx_p95": 25.745901987669097,
+        "source_pixel_model_approx_max": 34.246528451370956,
+        "rpc_fit_log_validation": {
+          "n_points": 196,
+          "median_px": 0.21714267105452845,
+          "p95_px": 0.5222076629982737,
+          "max_px": 0.7286219933113618
+        },
+        "ortho_finite_fraction": 1.0,
+        "dn_percentiles": [
+          236.27250076293944,
+          257.87744598388673,
+          298.8851837158203,
+          362.53734588623047,
+          435.92295837402344,
+          551.3659210205078,
+          683.2149047851562,
+          765.729733276367,
+          1093.518582763672
+        ]
+      },
+      "T2_FWDPAN": {
+        "image": "reproduction/work/t2_ba_inputs_v3/T2_FWDPAN_TIEBA_V3.tif",
+        "rpc": "reproduction/work/t2_ba_inputs_v3/T2_FWDPAN_TIEBA_V3.rpb",
+        "same_pinhole_in_both_pipelines": true,
+        "source_pixel_model_approx_p50": 13.961730706837768,
+        "source_pixel_model_approx_p95": 23.137416914620744,
+        "source_pixel_model_approx_max": 30.481118235941786,
+        "rpc_fit_log_validation": {
+          "n_points": 196,
+          "median_px": 0.2084879267174954,
+          "p95_px": 0.5120470232903784,
+          "max_px": 0.6559489335036637
+        },
+        "ortho_finite_fraction": 1.0,
+        "dn_percentiles": [
+          66.23909759521484,
+          67.94168014526367,
+          68.99163665771485,
+          72.05654907226562,
+          81.3631477355957,
+          187.3632354736328,
+          265.24035339355464,
+          320.3829925537109,
+          460.6435986328132
+        ]
+      },
+      "T2_BWDPAN": {
+        "image": "reproduction/work/t2_ba_inputs_v3/T2_BWDPAN_TIEBA_V3.tif",
+        "rpc": "reproduction/work/t2_ba_inputs_v3/T2_BWDPAN_TIEBA_V3.rpb",
+        "same_pinhole_in_both_pipelines": true,
+        "source_pixel_model_approx_p50": 16.82140127775957,
+        "source_pixel_model_approx_p95": 25.958143334739432,
+        "source_pixel_model_approx_max": 33.40794776960848,
+        "rpc_fit_log_validation": {
+          "n_points": 196,
+          "median_px": 0.19071526940223102,
+          "p95_px": 0.5606187476567254,
+          "max_px": 0.6758393422279759
+        },
+        "ortho_finite_fraction": 1.0,
+        "dn_percentiles": [
+          11.098140172958374,
+          14.779401779174805,
+          16.160641860961913,
+          18.56930112838745,
+          24.55351161956787,
+          213.72056579589844,
+          333.651708984375,
+          409.3214523315427,
+          545.9668859863282
+        ]
+      }
+    }
+  },
+  "sign": "T2 minus T1; positive E east, positive N north; correction added to T1",
+  "split": "200 m target-footprint checkerboard with 15 m edge guards. Odd index sum is holdout. SIFT paired without searching around a fitted offset. Visual cutoff evaluated without vectors. Duplicate within 12 m in either date thinned in approval order.",
+  "vertical": "Raw v3 independent model DSMs, sampled at common grid positions within 15 m of verified T2 holdout landmarks. Candidate mask used; common finite values only. No horizontal shift applied."
+}

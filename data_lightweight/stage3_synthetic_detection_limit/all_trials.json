@@ -1,0 +1,4119 @@
+[
+  {
+    "case_id": "A_exact",
+    "group": "A",
+    "trial_type": "exact",
+    "location": null,
+    "truth_m": 0.0,
+    "detail": {},
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.0,
+    "best_nonzero_loss": 7.390601459418702e-05,
+    "absolute_gain_best_nonzero": -7.390601459418702e-05,
+    "relative_gain_best_nonzero": -73906014.59418702,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011319446795868274,
+    "bwd_gain_best_nonzero": -3.461756122969129e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L1_noise_1",
+    "group": "A",
+    "trial_type": "noise",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 11411098402,
+      "principal_shift_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.00042633778695158684,
+    "best_nonzero_loss": 0.0004977315397490005,
+    "absolute_gain_best_nonzero": -7.13937527974137e-05,
+    "relative_gain_best_nonzero": -0.1674581868707802,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.0001112069277298705,
+    "bwd_gain_best_nonzero": -3.1580577864956914e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L1_noise_2",
+    "group": "A",
+    "trial_type": "noise",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 17691097633,
+      "principal_shift_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.00042510224337868126,
+    "best_nonzero_loss": 0.0004967866987376268,
+    "absolute_gain_best_nonzero": -7.168445535894556e-05,
+    "relative_gain_best_nonzero": -0.16862873926329536,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011117447305259435,
+    "bwd_gain_best_nonzero": -3.219443766529678e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L1_noise_3",
+    "group": "A",
+    "trial_type": "noise",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 32395485606,
+      "principal_shift_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.00042467509983695723,
+    "best_nonzero_loss": 0.0004958997060138875,
+    "absolute_gain_best_nonzero": -7.122460617693026e-05,
+    "relative_gain_best_nonzero": -0.16771552229993014,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011080238479273344,
+    "bwd_gain_best_nonzero": -3.164682756112713e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L1_noise_4",
+    "group": "A",
+    "trial_type": "noise",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 3321269185,
+      "principal_shift_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.0004256312029983111,
+    "best_nonzero_loss": 0.0004973372854776299,
+    "absolute_gain_best_nonzero": -7.170608247931878e-05,
+    "relative_gain_best_nonzero": -0.1684699852224023,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011160237634273452,
+    "bwd_gain_best_nonzero": -3.1809788615902934e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L1_pose_noise_1",
+    "group": "A",
+    "trial_type": "pose_noise",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 27305281947,
+      "principal_shift_xy_px": [
+        [
+          -0.16772220959637882,
+          0.01843904741574759
+        ],
+        [
+          0.14609297390534598,
+          -0.11979299535317574
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 2.0,
+    "raw_selected_center_local_m": [
+      -393.44262295081967,
+      32.78688524590166
+    ],
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -393.44262295081967,
+      32.78688524590166
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.014431842408232235,
+    "best_nonzero_loss": 0.01443121708048101,
+    "absolute_gain_best_nonzero": 6.253277512243555e-07,
+    "relative_gain_best_nonzero": 4.332972419846097e-05,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -3.1333269742438163e-05,
+    "bwd_gain_best_nonzero": 3.258392524488861e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L1_pose_noise_2",
+    "group": "A",
+    "trial_type": "pose_noise",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 17594285252,
+      "principal_shift_xy_px": [
+        [
+          -0.18058338035977417,
+          0.14971215396733428
+        ],
+        [
+          0.030083185672117596,
+          -0.13835690867037256
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 2.0,
+    "raw_selected_center_local_m": [
+      -180.327868852459,
+      0.0
+    ],
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      0.0
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.014216111801600526,
+    "best_nonzero_loss": 0.014164987716806401,
+    "absolute_gain_best_nonzero": 5.112408479412446e-05,
+    "relative_gain_best_nonzero": 0.003596207282807711,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": 5.6466402477580585e-05,
+    "bwd_gain_best_nonzero": 4.5781767110668337e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L1_pose_noise_3",
+    "group": "A",
+    "trial_type": "pose_noise",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 13639127568,
+      "principal_shift_xy_px": [
+        [
+          0.02461097207909063,
+          -0.13495920759741498
+        ],
+        [
+          -0.02114033293990558,
+          -0.1767541713586942
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -213.11475409836066,
+      -32.78688524590166
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.012027365511384749,
+    "best_nonzero_loss": 0.012042692204151762,
+    "absolute_gain_best_nonzero": -1.5326692767013428e-05,
+    "relative_gain_best_nonzero": -0.0012743183661048326,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": 1.0224589448213847e-05,
+    "bwd_gain_best_nonzero": -4.08779749822407e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L1_pose_noise_4",
+    "group": "A",
+    "trial_type": "pose_noise",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 32343006612,
+      "principal_shift_xy_px": [
+        [
+          0.15500196652924136,
+          0.13912202735195417
+        ],
+        [
+          0.03455433495365559,
+          0.15634690590534456
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 2.0,
+    "raw_selected_center_local_m": [
+      -131.14754098360658,
+      -344.2622950819672
+    ],
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -131.14754098360658,
+      -344.2622950819672
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.015421037009010014,
+    "best_nonzero_loss": 0.015365192014880954,
+    "absolute_gain_best_nonzero": 5.584499412905966e-05,
+    "relative_gain_best_nonzero": 0.0036213514108312714,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": 0.00017827246357962623,
+    "bwd_gain_best_nonzero": -6.658247532151038e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B1_L1_global_-1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B1",
+      "sign": -1,
+      "view_multipliers": [
+        0.9788783949739475,
+        1.0232005306752965
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -360.655737704918,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.0034263658794516667,
+    "best_nonzero_loss": 0.0034694203571581203,
+    "absolute_gain_best_nonzero": -4.305447770645366e-05,
+    "relative_gain_best_nonzero": -0.012565639286994014,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -7.719221247766634e-05,
+    "bwd_gain_best_nonzero": -8.916742935240977e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B1_L1_global_+1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B1",
+      "sign": 1,
+      "view_multipliers": [
+        0.9494259647526552,
+        0.9362745097593127
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.0031966770150680026,
+    "best_nonzero_loss": 0.0032444530441418287,
+    "absolute_gain_best_nonzero": -4.7776029073826054e-05,
+    "relative_gain_best_nonzero": -0.014945529012980286,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -9.024699577196834e-05,
+    "bwd_gain_best_nonzero": -5.305062375683331e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B1_L1_local_-1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B1",
+      "sign": -1,
+      "view_multipliers": [
+        1.0273341290691642,
+        1.0579408271319088
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 2.4409125302943927e-05,
+    "best_nonzero_loss": 9.831513989713093e-05,
+    "absolute_gain_best_nonzero": -7.3906014594187e-05,
+    "relative_gain_best_nonzero": -3.027802663017727,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011319446795868272,
+    "bwd_gain_best_nonzero": -3.461756122969129e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B1_L1_local_+1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B1",
+      "sign": 1,
+      "view_multipliers": [
+        1.0793928863431035,
+        0.9703864075577412
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 2.3841421425117274e-05,
+    "best_nonzero_loss": 9.774743601930429e-05,
+    "absolute_gain_best_nonzero": -7.390601459418702e-05,
+    "relative_gain_best_nonzero": -3.0998996778072128,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011319446795868275,
+    "bwd_gain_best_nonzero": -3.4617561229691285e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B2_L1_global_-1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B2",
+      "sign": -1,
+      "view_multipliers": [
+        1.086559707198259,
+        1.0111887007192601
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -360.655737704918,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.012206906475072232,
+    "best_nonzero_loss": 0.012230546633826774,
+    "absolute_gain_best_nonzero": -2.3640158754542617e-05,
+    "relative_gain_best_nonzero": -0.0019366216004700512,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -4.388443348263445e-05,
+    "bwd_gain_best_nonzero": -3.395884026450788e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B2_L1_global_+1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B2",
+      "sign": 1,
+      "view_multipliers": [
+        1.0806145611092366,
+        1.0228812127868878
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -360.655737704918,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.011449820670051389,
+    "best_nonzero_loss": 0.011477855452134016,
+    "absolute_gain_best_nonzero": -2.8034782082627524e-05,
+    "relative_gain_best_nonzero": -0.0024484909319109622,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -5.3870241496424554e-05,
+    "bwd_gain_best_nonzero": -2.199322668833964e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B2_L1_local_-1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B2",
+      "sign": -1,
+      "view_multipliers": [
+        0.9996484452300309,
+        0.9578361992435285
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 6.928892868217613e-05,
+    "best_nonzero_loss": 0.00013318103954677705,
+    "absolute_gain_best_nonzero": -6.389211086460092e-05,
+    "relative_gain_best_nonzero": -0.9221113975895043,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00010866559157559787,
+    "bwd_gain_best_nonzero": -1.9118630153603955e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B2_L1_local_+1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B2",
+      "sign": 1,
+      "view_multipliers": [
+        0.9545208810151964,
+        1.0071380349655525
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 6.970182737509568e-05,
+    "best_nonzero_loss": 0.00013595695332795118,
+    "absolute_gain_best_nonzero": -6.62551259528555e-05,
+    "relative_gain_best_nonzero": -0.9505507738887247,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011922185388065848,
+    "bwd_gain_best_nonzero": -1.3288398025052491e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B3_L1_global_-1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B3",
+      "sign": -1,
+      "view_multipliers": [
+        1.0120305752157461,
+        0.9056274919995412
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -213.11475409836066,
+      -32.78688524590166
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.02061979689659602,
+    "best_nonzero_loss": 0.020631723151066785,
+    "absolute_gain_best_nonzero": -1.1926254470766284e-05,
+    "relative_gain_best_nonzero": -0.0005783885520586824,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -2.003876955609246e-05,
+    "bwd_gain_best_nonzero": -3.813739385440107e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B3_L1_global_+1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B3",
+      "sign": 1,
+      "view_multipliers": [
+        0.9542255183938596,
+        1.088131748082582
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -213.11475409836066,
+      -32.78688524590166
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.019486569571795023,
+    "best_nonzero_loss": 0.01950393850964693,
+    "absolute_gain_best_nonzero": -1.736893785190749e-05,
+    "relative_gain_best_nonzero": -0.0008913286552522509,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -3.2781748919408216e-05,
+    "bwd_gain_best_nonzero": -1.956126784403295e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B3_L1_local_-1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B3",
+      "sign": -1,
+      "view_multipliers": [
+        1.0070523066928632,
+        1.092459486247037
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.0001263212804711723,
+    "best_nonzero_loss": 0.0001776847917586923,
+    "absolute_gain_best_nonzero": -5.1363511287520015e-05,
+    "relative_gain_best_nonzero": -0.4066101221895202,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -8.720014534935554e-05,
+    "bwd_gain_best_nonzero": -1.552687722568448e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B3_L1_local_+1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L1",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B3",
+      "sign": 1,
+      "view_multipliers": [
+        1.0030743987720618,
+        0.9350923115033744
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.00011531592061305693,
+    "best_nonzero_loss": 0.00017128294637351003,
+    "absolute_gain_best_nonzero": -5.59670257604531e-05,
+    "relative_gain_best_nonzero": -0.4853365039529164,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.0001025164491941745,
+    "bwd_gain_best_nonzero": -9.417602326731712e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L1_-2m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L1",
+    "truth_m": -2.0,
+    "detail": {},
+    "selected_m": -2.0,
+    "selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "raw_selected_m": -2.0,
+    "raw_selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.52268050859358,
+    "center_error_m": 5.52268050859358,
+    "patch_iou": 0.7862068965517242,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.00010579834890848323,
+    "best_nonzero_loss": 4.088576836897392e-05,
+    "absolute_gain_best_nonzero": 6.491258053950932e-05,
+    "relative_gain_best_nonzero": 0.6135500337123355,
+    "selected_loss_improvement": 6.491258053950932e-05,
+    "fwd_gain_best_nonzero": 0.00010701835802567357,
+    "bwd_gain_best_nonzero": 2.2806803053345042e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L1_+2m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L1",
+    "truth_m": 2.0,
+    "detail": {},
+    "selected_m": 2.0,
+    "selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "raw_selected_m": 2.0,
+    "raw_selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.52268050859358,
+    "center_error_m": 5.52268050859358,
+    "patch_iou": 0.7862068965517242,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.00010872816870668647,
+    "best_nonzero_loss": 4.0876784510580826e-05,
+    "absolute_gain_best_nonzero": 6.785138419610565e-05,
+    "relative_gain_best_nonzero": 0.6240460499168968,
+    "selected_loss_improvement": 6.785138419610565e-05,
+    "fwd_gain_best_nonzero": 0.00011335106791609402,
+    "bwd_gain_best_nonzero": 2.2351700476117275e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L1_-5m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L1",
+    "truth_m": -5.0,
+    "detail": {},
+    "selected_m": -5.0,
+    "selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "raw_selected_m": -5.0,
+    "raw_selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "best_nonzero_m": -5.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.52268050859358,
+    "center_error_m": 5.52268050859358,
+    "patch_iou": 0.7862068965517242,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.00030370323441757997,
+    "best_nonzero_loss": 0.0001158025138654829,
+    "absolute_gain_best_nonzero": 0.00018790072055209706,
+    "relative_gain_best_nonzero": 0.6186984505200922,
+    "selected_loss_improvement": 0.00018790072055209706,
+    "fwd_gain_best_nonzero": 0.0003168111435655736,
+    "bwd_gain_best_nonzero": 5.899029753862048e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L1_+5m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L1",
+    "truth_m": 5.0,
+    "detail": {},
+    "selected_m": 5.0,
+    "selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "raw_selected_m": 5.0,
+    "raw_selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "best_nonzero_m": 5.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.52268050859358,
+    "center_error_m": 5.52268050859358,
+    "patch_iou": 0.7862068965517242,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.0003148500632049314,
+    "best_nonzero_loss": 0.00011579921717913868,
+    "absolute_gain_best_nonzero": 0.0001990508460257927,
+    "relative_gain_best_nonzero": 0.6322083724538856,
+    "selected_loss_improvement": 0.0001990508460257927,
+    "fwd_gain_best_nonzero": 0.00033636836135521276,
+    "bwd_gain_best_nonzero": 6.173333069637267e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L1_-10m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L1",
+    "truth_m": -10.0,
+    "detail": {},
+    "selected_m": -10.0,
+    "selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "raw_selected_m": -10.0,
+    "raw_selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "best_nonzero_m": -10.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.52268050859358,
+    "center_error_m": 5.52268050859358,
+    "patch_iou": 0.7862068965517242,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.0006246669870147146,
+    "best_nonzero_loss": 0.00023541574128814786,
+    "absolute_gain_best_nonzero": 0.00038925124572656677,
+    "relative_gain_best_nonzero": 0.6231340119105696,
+    "selected_loss_improvement": 0.00038925124572656677,
+    "fwd_gain_best_nonzero": 0.0006379056996802509,
+    "bwd_gain_best_nonzero": 0.00014059679177288255,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L1_+10m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L1",
+    "truth_m": 10.0,
+    "detail": {},
+    "selected_m": 10.0,
+    "selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "raw_selected_m": 10.0,
+    "raw_selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "best_nonzero_m": 10.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.52268050859358,
+    "center_error_m": 5.52268050859358,
+    "patch_iou": 0.7862068965517242,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.0006568846510480048,
+    "best_nonzero_loss": 0.00024040406401024003,
+    "absolute_gain_best_nonzero": 0.0004164805870377648,
+    "relative_gain_best_nonzero": 0.6340239285136358,
+    "selected_loss_improvement": 0.0004164805870377648,
+    "fwd_gain_best_nonzero": 0.0006760820772351075,
+    "bwd_gain_best_nonzero": 0.00015687909684042206,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "D_L1_-3.5m",
+    "group": "D",
+    "trial_type": "off_grid",
+    "location": "L1",
+    "truth_m": -3.5,
+    "detail": {},
+    "selected_m": -2.0,
+    "selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "raw_selected_m": -2.0,
+    "raw_selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.52268050859358,
+    "center_error_m": 5.52268050859358,
+    "patch_iou": 0.7862068965517242,
+    "quantization_error_m": 1.5,
+    "signed_amplitude_error_m": 1.5,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.00020038363079527663,
+    "best_nonzero_loss": 0.00010997869047687504,
+    "absolute_gain_best_nonzero": 9.040494031840159e-05,
+    "relative_gain_best_nonzero": 0.4511593085702916,
+    "selected_loss_improvement": 9.040494031840159e-05,
+    "fwd_gain_best_nonzero": 0.00015376979495449145,
+    "bwd_gain_best_nonzero": 2.7040085682311722e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "D_L1_+3.5m",
+    "group": "D",
+    "trial_type": "off_grid",
+    "location": "L1",
+    "truth_m": 3.5,
+    "detail": {},
+    "selected_m": 2.0,
+    "selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "raw_selected_m": 2.0,
+    "raw_selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.52268050859358,
+    "center_error_m": 5.52268050859358,
+    "patch_iou": 0.7862068965517242,
+    "quantization_error_m": 1.5,
+    "signed_amplitude_error_m": -1.5,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.00020852082843950386,
+    "best_nonzero_loss": 0.00010927225000338691,
+    "absolute_gain_best_nonzero": 9.924857843611695e-05,
+    "relative_gain_best_nonzero": 0.47596481933655366,
+    "selected_loss_improvement": 9.924857843611695e-05,
+    "fwd_gain_best_nonzero": 0.0001710377482671725,
+    "bwd_gain_best_nonzero": 2.7459408605061403e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "D_L1_-7.5m",
+    "group": "D",
+    "trial_type": "off_grid",
+    "location": "L1",
+    "truth_m": -7.5,
+    "detail": {},
+    "selected_m": -5.0,
+    "selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "raw_selected_m": -5.0,
+    "raw_selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "best_nonzero_m": -5.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.52268050859358,
+    "center_error_m": 5.52268050859358,
+    "patch_iou": 0.7862068965517242,
+    "quantization_error_m": 2.5,
+    "signed_amplitude_error_m": 2.5,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.0004751440433707414,
+    "best_nonzero_loss": 0.00023998847150594757,
+    "absolute_gain_best_nonzero": 0.00023515557186479382,
+    "relative_gain_best_nonzero": 0.4949142794605311,
+    "selected_loss_improvement": 0.00023515557186479382,
+    "fwd_gain_best_nonzero": 0.0003956682299799907,
+    "bwd_gain_best_nonzero": 7.464291374959695e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "D_L1_+7.5m",
+    "group": "D",
+    "trial_type": "off_grid",
+    "location": "L1",
+    "truth_m": 7.5,
+    "detail": {},
+    "selected_m": 5.0,
+    "selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "raw_selected_m": 5.0,
+    "raw_selected_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "best_nonzero_m": 5.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      -262.29508196721315
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.52268050859358,
+    "center_error_m": 5.52268050859358,
+    "patch_iou": 0.7862068965517242,
+    "quantization_error_m": 2.5,
+    "signed_amplitude_error_m": -2.5,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.0004963180724744252,
+    "best_nonzero_loss": 0.00024064011160701592,
+    "absolute_gain_best_nonzero": 0.00025567796086740924,
+    "relative_gain_best_nonzero": 0.5151494072998604,
+    "selected_loss_improvement": 0.00025567796086740924,
+    "fwd_gain_best_nonzero": 0.00043201306391009653,
+    "bwd_gain_best_nonzero": 7.934285782472189e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L2_noise_1",
+    "group": "A",
+    "trial_type": "noise",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 27703979271,
+      "principal_shift_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.00042466517510589285,
+    "best_nonzero_loss": 0.0004961554898493571,
+    "absolute_gain_best_nonzero": -7.149031474346426e-05,
+    "relative_gain_best_nonzero": -0.1683451314924463,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011125653672177283,
+    "bwd_gain_best_nonzero": -3.172409276515554e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L2_noise_2",
+    "group": "A",
+    "trial_type": "noise",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 11393240418,
+      "principal_shift_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.0004255475801200001,
+    "best_nonzero_loss": 0.0004970688267307728,
+    "absolute_gain_best_nonzero": -7.152124661077277e-05,
+    "relative_gain_best_nonzero": -0.1680687423733076,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011140317010212481,
+    "bwd_gain_best_nonzero": -3.1639323119420624e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L2_noise_3",
+    "group": "A",
+    "trial_type": "noise",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 23681303782,
+      "principal_shift_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.00042471707229620816,
+    "best_nonzero_loss": 0.0004962516268729218,
+    "absolute_gain_best_nonzero": -7.153455457671365e-05,
+    "relative_gain_best_nonzero": -0.16842872406792184,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011129857560141822,
+    "bwd_gain_best_nonzero": -3.177053355200908e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L2_noise_4",
+    "group": "A",
+    "trial_type": "noise",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 34109660841,
+      "principal_shift_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.00042604493599052325,
+    "best_nonzero_loss": 0.0004975624991127589,
+    "absolute_gain_best_nonzero": -7.151756312223569e-05,
+    "relative_gain_best_nonzero": -0.1678638966942832,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011111370633235749,
+    "bwd_gain_best_nonzero": -3.1921419912113945e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L2_pose_noise_1",
+    "group": "A",
+    "trial_type": "pose_noise",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 12587422971,
+      "principal_shift_xy_px": [
+        [
+          -0.08136347845464185,
+          -0.1702705263422053
+        ],
+        [
+          -0.013335779926134522,
+          -0.13111494911603055
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": -2.0,
+    "raw_selected_center_local_m": [
+      -131.14754098360658,
+      -360.655737704918
+    ],
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -131.14754098360658,
+      -360.655737704918
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.012667666142483757,
+    "best_nonzero_loss": 0.012607697089542555,
+    "absolute_gain_best_nonzero": 5.9969052941201764e-05,
+    "relative_gain_best_nonzero": 0.0047340253734729065,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": 0.0001792010414635361,
+    "bwd_gain_best_nonzero": -5.926293558113083e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L2_pose_noise_2",
+    "group": "A",
+    "trial_type": "pose_noise",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 4669976373,
+      "principal_shift_xy_px": [
+        [
+          0.1839789228321066,
+          0.16958087391516247
+        ],
+        [
+          -0.03473558608895497,
+          0.11128250406227158
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 2.0,
+    "raw_selected_center_local_m": [
+      -131.14754098360658,
+      -344.2622950819672
+    ],
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -131.14754098360658,
+      -344.2622950819672
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.015061111115968752,
+    "best_nonzero_loss": 0.014983552969883126,
+    "absolute_gain_best_nonzero": 7.755814608562638e-05,
+    "relative_gain_best_nonzero": 0.005149563368096678,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": 0.00021421513354703825,
+    "bwd_gain_best_nonzero": -5.9098841375787234e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L2_pose_noise_3",
+    "group": "A",
+    "trial_type": "pose_noise",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 33107422813,
+      "principal_shift_xy_px": [
+        [
+          0.03747664190392333,
+          0.1857466368138198
+        ],
+        [
+          0.18331234610861702,
+          0.1774966345160668
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 2.0,
+    "raw_selected_center_local_m": [
+      -131.14754098360658,
+      -344.2622950819672
+    ],
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -131.14754098360658,
+      -344.2622950819672
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.020086826683914892,
+    "best_nonzero_loss": 0.02004420104137168,
+    "absolute_gain_best_nonzero": 4.262564254321061e-05,
+    "relative_gain_best_nonzero": 0.0021220695142127313,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": 0.0001517238422667714,
+    "bwd_gain_best_nonzero": -6.647255718035192e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L2_pose_noise_4",
+    "group": "A",
+    "trial_type": "pose_noise",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 8098579472,
+      "principal_shift_xy_px": [
+        [
+          0.14909672924848577,
+          0.06067209849693411
+        ],
+        [
+          0.17382178471505555,
+          -0.029650053634534324
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 2.0,
+    "raw_selected_center_local_m": [
+      -131.14754098360658,
+      -344.2622950819672
+    ],
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -131.14754098360658,
+      -344.2622950819672
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.014738688347540684,
+    "best_nonzero_loss": 0.014717681432829035,
+    "absolute_gain_best_nonzero": 2.1006914711648936e-05,
+    "relative_gain_best_nonzero": 0.001425290651128679,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": 8.107802520365345e-05,
+    "bwd_gain_best_nonzero": -3.906419578035558e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B1_L2_global_-1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B1",
+      "sign": -1,
+      "view_multipliers": [
+        1.0539971546676714,
+        0.9629236817904341
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -360.655737704918,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.0034456302945974453,
+    "best_nonzero_loss": 0.0034881653560171503,
+    "absolute_gain_best_nonzero": -4.2535061419705054e-05,
+    "relative_gain_best_nonzero": -0.01234463879842177,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -7.554459621157e-05,
+    "bwd_gain_best_nonzero": -9.525526627840973e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B1_L2_global_+1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B1",
+      "sign": 1,
+      "view_multipliers": [
+        0.9247637926131623,
+        1.0685157594980734
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.0033962221839333984,
+    "best_nonzero_loss": 0.0034435890216686455,
+    "absolute_gain_best_nonzero": -4.736683773524713e-05,
+    "relative_gain_best_nonzero": -0.013946919597700861,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -9.062306647857369e-05,
+    "bwd_gain_best_nonzero": -4.110608991921005e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B1_L2_local_-1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B1",
+      "sign": -1,
+      "view_multipliers": [
+        0.9659276112423472,
+        1.0034811430282413
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 1.9398842953131694e-05,
+    "best_nonzero_loss": 9.33048575473187e-05,
+    "absolute_gain_best_nonzero": -7.390601459418702e-05,
+    "relative_gain_best_nonzero": -3.809815604608307,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011319446795868272,
+    "bwd_gain_best_nonzero": -3.461756122969129e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B1_L2_local_+1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B1",
+      "sign": 1,
+      "view_multipliers": [
+        0.9467278242610816,
+        0.9502986408973086
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 1.864021139649421e-05,
+    "best_nonzero_loss": 9.254622599068122e-05,
+    "absolute_gain_best_nonzero": -7.390601459418702e-05,
+    "relative_gain_best_nonzero": -3.964869980395556,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011319446795868274,
+    "bwd_gain_best_nonzero": -3.46175612296913e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B2_L2_global_-1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B2",
+      "sign": -1,
+      "view_multipliers": [
+        1.070278523294753,
+        0.9486412296613547
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -360.655737704918,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.0116608587119918,
+    "best_nonzero_loss": 0.011684746919826537,
+    "absolute_gain_best_nonzero": -2.3888207834736955e-05,
+    "relative_gain_best_nonzero": -0.002048580505496631,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -4.4319311683908846e-05,
+    "bwd_gain_best_nonzero": -3.4571039855633284e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B2_L2_global_+1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B2",
+      "sign": 1,
+      "view_multipliers": [
+        1.0046589739753815,
+        0.9565849150512686
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -360.655737704918,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.010613403017624534,
+    "best_nonzero_loss": 0.010642529066720134,
+    "absolute_gain_best_nonzero": -2.912604909559996e-05,
+    "relative_gain_best_nonzero": -0.002744270527297745,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -5.59308887792976e-05,
+    "bwd_gain_best_nonzero": -2.3212094119023224e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B2_L2_local_-1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B2",
+      "sign": -1,
+      "view_multipliers": [
+        0.9662716203617553,
+        0.9355425049141762
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 5.680190678794058e-05,
+    "best_nonzero_loss": 0.00012412279702569975,
+    "absolute_gain_best_nonzero": -6.732089023775917e-05,
+    "relative_gain_best_nonzero": -1.1851871538237135,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011968210380524489,
+    "bwd_gain_best_nonzero": -1.495967667027346e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B2_L2_local_+1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B2",
+      "sign": 1,
+      "view_multipliers": [
+        1.0945510944115788,
+        1.0747709647952206
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 6.497133136682825e-05,
+    "best_nonzero_loss": 0.0001296519126930604,
+    "absolute_gain_best_nonzero": -6.468058132623214e-05,
+    "relative_gain_best_nonzero": -0.9955249487046136,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011510709899914807,
+    "bwd_gain_best_nonzero": -1.4254063653316223e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B3_L2_global_-1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B3",
+      "sign": -1,
+      "view_multipliers": [
+        0.972586268917293,
+        0.9354254909491038
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -213.11475409836066,
+      -32.78688524590166
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.020483835385216236,
+    "best_nonzero_loss": 0.020496834552608964,
+    "absolute_gain_best_nonzero": -1.29991673927278e-05,
+    "relative_gain_best_nonzero": -0.0006346061246962407,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -2.2231299347006545e-05,
+    "bwd_gain_best_nonzero": -3.7670354384490568e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B3_L2_global_+1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B3",
+      "sign": 1,
+      "view_multipliers": [
+        1.0584328494259048,
+        1.028322853215307
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -213.11475409836066,
+      -32.78688524590166
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.01989557861711396,
+    "best_nonzero_loss": 0.019909853306116505,
+    "absolute_gain_best_nonzero": -1.4274689002544139e-05,
+    "relative_gain_best_nonzero": -0.000717480465245942,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -2.6332003013156136e-05,
+    "bwd_gain_best_nonzero": -2.2173749919321417e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B3_L2_local_-1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B3",
+      "sign": -1,
+      "view_multipliers": [
+        0.9594481475629659,
+        1.0103622305100939
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.00010021398558463646,
+    "best_nonzero_loss": 0.0001556810480782901,
+    "absolute_gain_best_nonzero": -5.546706249365363e-05,
+    "relative_gain_best_nonzero": -0.5534862441610858,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00010094327079235533,
+    "bwd_gain_best_nonzero": -9.990854194951945e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B3_L2_local_+1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L2",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B3",
+      "sign": 1,
+      "view_multipliers": [
+        1.0234113408491263,
+        0.9514703696685252
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 9.943701671824517e-05,
+    "best_nonzero_loss": 0.00015308653288908098,
+    "absolute_gain_best_nonzero": -5.364951617083581e-05,
+    "relative_gain_best_nonzero": -0.5395326402727039,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -9.696602904792508e-05,
+    "bwd_gain_best_nonzero": -1.033300329374654e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L2_-2m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L2",
+    "truth_m": -2.0,
+    "detail": {},
+    "selected_m": -2.0,
+    "selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "raw_selected_m": -2.0,
+    "raw_selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593618,
+    "center_error_m": 5.522680508593618,
+    "patch_iou": 0.853743876836949,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.0001068906274333796,
+    "best_nonzero_loss": 2.4605898034717586e-05,
+    "absolute_gain_best_nonzero": 8.228472939866201e-05,
+    "relative_gain_best_nonzero": 0.7698030348820489,
+    "selected_loss_improvement": 8.228472939866201e-05,
+    "fwd_gain_best_nonzero": 0.00013871187515699708,
+    "bwd_gain_best_nonzero": 2.5857583640326948e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L2_+2m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L2",
+    "truth_m": 2.0,
+    "detail": {},
+    "selected_m": 2.0,
+    "selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "raw_selected_m": 2.0,
+    "raw_selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593618,
+    "center_error_m": 5.522680508593618,
+    "patch_iou": 0.853743876836949,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.00011198318934941482,
+    "best_nonzero_loss": 2.4513858235659966e-05,
+    "absolute_gain_best_nonzero": 8.746933111375486e-05,
+    "relative_gain_best_nonzero": 0.7810934089475631,
+    "selected_loss_improvement": 8.746933111375486e-05,
+    "fwd_gain_best_nonzero": 0.0001480639562573638,
+    "bwd_gain_best_nonzero": 2.6874705970145916e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L2_-5m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L2",
+    "truth_m": -5.0,
+    "detail": {},
+    "selected_m": -5.0,
+    "selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "raw_selected_m": -5.0,
+    "raw_selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "best_nonzero_m": -5.0,
+    "best_nonzero_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593618,
+    "center_error_m": 5.522680508593618,
+    "patch_iou": 0.853743876836949,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.0003237921097845327,
+    "best_nonzero_loss": 6.751104495547884e-05,
+    "absolute_gain_best_nonzero": 0.0002562810648290538,
+    "relative_gain_best_nonzero": 0.791498795321467,
+    "selected_loss_improvement": 0.0002562810648290538,
+    "fwd_gain_best_nonzero": 0.0004361203756502813,
+    "bwd_gain_best_nonzero": 7.644175400782639e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L2_+5m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L2",
+    "truth_m": 5.0,
+    "detail": {},
+    "selected_m": 5.0,
+    "selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "raw_selected_m": 5.0,
+    "raw_selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "best_nonzero_m": 5.0,
+    "best_nonzero_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593618,
+    "center_error_m": 5.522680508593618,
+    "patch_iou": 0.853743876836949,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.00034502354976450494,
+    "best_nonzero_loss": 6.71814124334777e-05,
+    "absolute_gain_best_nonzero": 0.00027784213733102723,
+    "relative_gain_best_nonzero": 0.8052845596211267,
+    "selected_loss_improvement": 0.00027784213733102723,
+    "fwd_gain_best_nonzero": 0.0004800092804112975,
+    "bwd_gain_best_nonzero": 7.567499425075693e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L2_-10m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L2",
+    "truth_m": -10.0,
+    "detail": {},
+    "selected_m": -10.0,
+    "selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "raw_selected_m": -10.0,
+    "raw_selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "best_nonzero_m": -10.0,
+    "best_nonzero_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593618,
+    "center_error_m": 5.522680508593618,
+    "patch_iou": 0.853743876836949,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.0006658806413484212,
+    "best_nonzero_loss": 0.00015129822566768957,
+    "absolute_gain_best_nonzero": 0.0005145824156807316,
+    "relative_gain_best_nonzero": 0.7727847661086711,
+    "selected_loss_improvement": 0.0005145824156807316,
+    "fwd_gain_best_nonzero": 0.0008652375330473964,
+    "bwd_gain_best_nonzero": 0.0001639272983140669,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L2_+10m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L2",
+    "truth_m": 10.0,
+    "detail": {},
+    "selected_m": 10.0,
+    "selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "raw_selected_m": 10.0,
+    "raw_selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "best_nonzero_m": 10.0,
+    "best_nonzero_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593618,
+    "center_error_m": 5.522680508593618,
+    "patch_iou": 0.853743876836949,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.0007135162042700559,
+    "best_nonzero_loss": 0.00014262075975335744,
+    "absolute_gain_best_nonzero": 0.0005708954445166985,
+    "relative_gain_best_nonzero": 0.8001155980763438,
+    "selected_loss_improvement": 0.0005708954445166985,
+    "fwd_gain_best_nonzero": 0.0009515640539743423,
+    "bwd_gain_best_nonzero": 0.00019022683505905464,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "D_L2_-3.5m",
+    "group": "D",
+    "trial_type": "off_grid",
+    "location": "L2",
+    "truth_m": -3.5,
+    "detail": {},
+    "selected_m": -2.0,
+    "selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "raw_selected_m": -2.0,
+    "raw_selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593618,
+    "center_error_m": 5.522680508593618,
+    "patch_iou": 0.853743876836949,
+    "quantization_error_m": 1.5,
+    "signed_amplitude_error_m": 1.5,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.0002091259333623291,
+    "best_nonzero_loss": 9.996334860405497e-05,
+    "absolute_gain_best_nonzero": 0.00010916258475827413,
+    "relative_gain_best_nonzero": 0.5219944891728963,
+    "selected_loss_improvement": 0.00010916258475827413,
+    "fwd_gain_best_nonzero": 0.0001854526905461575,
+    "bwd_gain_best_nonzero": 3.287247897039071e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "D_L2_+3.5m",
+    "group": "D",
+    "trial_type": "off_grid",
+    "location": "L2",
+    "truth_m": 3.5,
+    "detail": {},
+    "selected_m": 2.0,
+    "selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "raw_selected_m": 2.0,
+    "raw_selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593618,
+    "center_error_m": 5.522680508593618,
+    "patch_iou": 0.853743876836949,
+    "quantization_error_m": 1.5,
+    "signed_amplitude_error_m": -1.5,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.00022265280180008536,
+    "best_nonzero_loss": 0.00010293829160786238,
+    "absolute_gain_best_nonzero": 0.00011971451019222298,
+    "relative_gain_best_nonzero": 0.537673495345061,
+    "selected_loss_improvement": 0.00011971451019222298,
+    "fwd_gain_best_nonzero": 0.00020508644112076364,
+    "bwd_gain_best_nonzero": 3.434257926368232e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "D_L2_-7.5m",
+    "group": "D",
+    "trial_type": "off_grid",
+    "location": "L2",
+    "truth_m": -7.5,
+    "detail": {},
+    "selected_m": -5.0,
+    "selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "raw_selected_m": -5.0,
+    "raw_selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "best_nonzero_m": -5.0,
+    "best_nonzero_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593618,
+    "center_error_m": 5.522680508593618,
+    "patch_iou": 0.853743876836949,
+    "quantization_error_m": 2.5,
+    "signed_amplitude_error_m": 2.5,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.0005127510869436409,
+    "best_nonzero_loss": 0.00020167584151225876,
+    "absolute_gain_best_nonzero": 0.0003110752454313821,
+    "relative_gain_best_nonzero": 0.6066788610544165,
+    "selected_loss_improvement": 0.0003110752454313821,
+    "fwd_gain_best_nonzero": 0.0005281719682377604,
+    "bwd_gain_best_nonzero": 9.397852262500375e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "D_L2_+7.5m",
+    "group": "D",
+    "trial_type": "off_grid",
+    "location": "L2",
+    "truth_m": 7.5,
+    "detail": {},
+    "selected_m": 5.0,
+    "selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "raw_selected_m": 5.0,
+    "raw_selected_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "best_nonzero_m": 5.0,
+    "best_nonzero_center_local_m": [
+      196.72131147540983,
+      -393.44262295081967
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593618,
+    "center_error_m": 5.522680508593618,
+    "patch_iou": 0.853743876836949,
+    "quantization_error_m": 2.5,
+    "signed_amplitude_error_m": -2.5,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.0005389199625443243,
+    "best_nonzero_loss": 0.00020586682120164512,
+    "absolute_gain_best_nonzero": 0.0003330531413426792,
+    "relative_gain_best_nonzero": 0.6180011216698745,
+    "selected_loss_improvement": 0.0003330531413426792,
+    "fwd_gain_best_nonzero": 0.0005657045900907423,
+    "bwd_gain_best_nonzero": 0.00010040169259461603,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L3_noise_1",
+    "group": "A",
+    "trial_type": "noise",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 12626675608,
+      "principal_shift_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.0004252597651230222,
+    "best_nonzero_loss": 0.0004965692866926281,
+    "absolute_gain_best_nonzero": -7.130952156960584e-05,
+    "relative_gain_best_nonzero": -0.16768461871528548,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.000111070474623281,
+    "bwd_gain_best_nonzero": -3.1548568515930733e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L3_noise_2",
+    "group": "A",
+    "trial_type": "noise",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 13604239702,
+      "principal_shift_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.0004244890030179736,
+    "best_nonzero_loss": 0.0004961567934509887,
+    "absolute_gain_best_nonzero": -7.166779043301513e-05,
+    "relative_gain_best_nonzero": -0.16883309090101586,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011137989840066142,
+    "bwd_gain_best_nonzero": -3.1955682465368684e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L3_noise_3",
+    "group": "A",
+    "trial_type": "noise",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 22761735843,
+      "principal_shift_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.00042377631930025665,
+    "best_nonzero_loss": 0.0004952823740189433,
+    "absolute_gain_best_nonzero": -7.150605471868666e-05,
+    "relative_gain_best_nonzero": -0.16873537161481347,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011137461614849921,
+    "bwd_gain_best_nonzero": -3.1637493288873937e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L3_noise_4",
+    "group": "A",
+    "trial_type": "noise",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 34007769360,
+      "principal_shift_xy_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.00042429876855031457,
+    "best_nonzero_loss": 0.000496032986248127,
+    "absolute_gain_best_nonzero": -7.173421769781241e-05,
+    "relative_gain_best_nonzero": -0.16906534502304588,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00011148575077502725,
+    "bwd_gain_best_nonzero": -3.198268462059763e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L3_pose_noise_1",
+    "group": "A",
+    "trial_type": "pose_noise",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 9741154022,
+      "principal_shift_xy_px": [
+        [
+          0.12683946590928896,
+          0.10928003094452299
+        ],
+        [
+          0.06482797991790379,
+          0.15927360783532118
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 2.0,
+    "raw_selected_center_local_m": [
+      -131.14754098360658,
+      -344.2622950819672
+    ],
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -131.14754098360658,
+      -344.2622950819672
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.014348784843222205,
+    "best_nonzero_loss": 0.014320129903652218,
+    "absolute_gain_best_nonzero": 2.865493956998727e-05,
+    "relative_gain_best_nonzero": 0.0019970290085939034,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": 0.00012413427641131888,
+    "bwd_gain_best_nonzero": -6.682439727134434e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L3_pose_noise_2",
+    "group": "A",
+    "trial_type": "pose_noise",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 32897697726,
+      "principal_shift_xy_px": [
+        [
+          -0.13422716593129402,
+          0.17558834067251244
+        ],
+        [
+          -0.06180179411967629,
+          -0.1272297468795135
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 2.0,
+    "raw_selected_center_local_m": [
+      -180.327868852459,
+      0.0
+    ],
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -180.327868852459,
+      0.0
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.014207653401439787,
+    "best_nonzero_loss": 0.014153297148305245,
+    "absolute_gain_best_nonzero": 5.43562531345413e-05,
+    "relative_gain_best_nonzero": 0.0038258431282559937,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": 7.347381595131444e-05,
+    "bwd_gain_best_nonzero": 3.523869031776643e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L3_pose_noise_3",
+    "group": "A",
+    "trial_type": "pose_noise",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 28765177880,
+      "principal_shift_xy_px": [
+        [
+          0.17530535141610454,
+          -0.13462510080676596
+        ],
+        [
+          0.05121181966078131,
+          0.021362436226524284
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": -2.0,
+    "raw_selected_center_local_m": [
+      -81.96721311475409,
+      -278.688524590164
+    ],
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -81.96721311475409,
+      -278.688524590164
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.010845502211610838,
+    "best_nonzero_loss": 0.010829660979892686,
+    "absolute_gain_best_nonzero": 1.5841231718152424e-05,
+    "relative_gain_best_nonzero": 0.0014606268487219818,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": 4.4407656393241624e-05,
+    "bwd_gain_best_nonzero": -1.272519295693851e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "A_L3_pose_noise_4",
+    "group": "A",
+    "trial_type": "pose_noise",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "noise_seed": 28129207928,
+      "principal_shift_xy_px": [
+        [
+          0.005482311981595961,
+          0.16237598760092592
+        ],
+        [
+          0.11581711466113703,
+          0.1657634648287623
+        ]
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -131.14754098360658,
+      -344.2622950819672
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.01535638550806153,
+    "best_nonzero_loss": 0.015358839192161515,
+    "absolute_gain_best_nonzero": -2.4536840999844767e-06,
+    "relative_gain_best_nonzero": -0.000159782658405937,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": 6.2610543775099e-05,
+    "bwd_gain_best_nonzero": -6.751791197506796e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B1_L3_global_-1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B1",
+      "sign": -1,
+      "view_multipliers": [
+        0.9837684678434535,
+        0.9740429361297901
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -360.655737704918,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.003343253687060374,
+    "best_nonzero_loss": 0.003386497291872733,
+    "absolute_gain_best_nonzero": -4.324360481235915e-05,
+    "relative_gain_best_nonzero": -0.012934586740972684,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -7.708197323012811e-05,
+    "bwd_gain_best_nonzero": -9.405236394590625e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B1_L3_global_+1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B1",
+      "sign": 1,
+      "view_multipliers": [
+        0.9583649670291986,
+        1.0285333999707702
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -327.86885245901635,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.003380205833457899,
+    "best_nonzero_loss": 0.003427482102686498,
+    "absolute_gain_best_nonzero": -4.7276269228599226e-05,
+    "relative_gain_best_nonzero": -0.013986210177099282,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -9.010941084254542e-05,
+    "bwd_gain_best_nonzero": -4.443127614653028e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B1_L3_local_-1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B1",
+      "sign": -1,
+      "view_multipliers": [
+        1.072509207631542,
+        1.088477489115691
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -409.8360655737705,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 3.131202836800959e-05,
+    "best_nonzero_loss": 9.901493502954982e-05,
+    "absolute_gain_best_nonzero": -6.770290666154023e-05,
+    "relative_gain_best_nonzero": -2.1622012431079023,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00010254227338957414,
+    "bwd_gain_best_nonzero": -3.2863539933506325e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B1_L3_local_+1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B1",
+      "sign": 1,
+      "view_multipliers": [
+        1.0938904281203197,
+        0.9700510864460726
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -409.8360655737705,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 2.9459675872607728e-05,
+    "best_nonzero_loss": 0.00010059222638308981,
+    "absolute_gain_best_nonzero": -7.113255051048207e-05,
+    "relative_gain_best_nonzero": -2.414573426336395,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -0.00010912170641266258,
+    "bwd_gain_best_nonzero": -3.3143394608301565e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B2_L3_global_-1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B2",
+      "sign": -1,
+      "view_multipliers": [
+        0.948405136149776,
+        0.9118178845414164
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -360.655737704918,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.010594276502279149,
+    "best_nonzero_loss": 0.010619909965807884,
+    "absolute_gain_best_nonzero": -2.5633463528735093e-05,
+    "relative_gain_best_nonzero": -0.002419557722815764,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -4.77735869839329e-05,
+    "bwd_gain_best_nonzero": -3.4933400735390197e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B2_L3_global_+1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B2",
+      "sign": 1,
+      "view_multipliers": [
+        0.9927950617283133,
+        1.0264846426721024
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -360.655737704918,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.010969915198344476,
+    "best_nonzero_loss": 0.010999149792735165,
+    "absolute_gain_best_nonzero": -2.9234594390688956e-05,
+    "relative_gain_best_nonzero": -0.002664979068853777,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -5.6276837141442174e-05,
+    "bwd_gain_best_nonzero": -2.1923516399340037e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B2_L3_local_-1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B2",
+      "sign": -1,
+      "view_multipliers": [
+        0.9127388808373792,
+        0.9893490136894906
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -409.8360655737705,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 8.437624561805462e-05,
+    "best_nonzero_loss": 0.0001387913691566997,
+    "absolute_gain_best_nonzero": -5.441512353864509e-05,
+    "relative_gain_best_nonzero": -0.6449104619440603,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -8.472209358927033e-05,
+    "bwd_gain_best_nonzero": -2.4108153488019895e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B2_L3_local_+1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B2",
+      "sign": 1,
+      "view_multipliers": [
+        1.0238695228780363,
+        1.013623115720437
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -409.8360655737705,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 8.293802267807273e-05,
+    "best_nonzero_loss": 0.00014029417266989602,
+    "absolute_gain_best_nonzero": -5.7356149991823294e-05,
+    "relative_gain_best_nonzero": -0.6915543455195875,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -9.223218031622387e-05,
+    "bwd_gain_best_nonzero": -2.248011966742273e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B3_L3_global_-1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B3",
+      "sign": -1,
+      "view_multipliers": [
+        1.0213940559364818,
+        0.9146917171582604
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -213.11475409836066,
+      -32.78688524590166
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.020878640937899137,
+    "best_nonzero_loss": 0.02089032169571165,
+    "absolute_gain_best_nonzero": -1.1680757812514153e-05,
+    "relative_gain_best_nonzero": -0.0005594596816553857,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -1.956192573817836e-05,
+    "bwd_gain_best_nonzero": -3.7995898868464772e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B3_L3_global_+1",
+    "group": "B",
+    "trial_type": "global",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B3",
+      "sign": 1,
+      "view_multipliers": [
+        0.9626618595426144,
+        0.9668546627676833
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -213.11475409836066,
+      -32.78688524590166
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.018254389410857157,
+    "best_nonzero_loss": 0.018271740765126984,
+    "absolute_gain_best_nonzero": -1.7351354269827535e-05,
+    "relative_gain_best_nonzero": -0.0009505305205939935,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -3.2218917115686e-05,
+    "bwd_gain_best_nonzero": -2.4837914239690673e-06,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B3_L3_local_-1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B3",
+      "sign": -1,
+      "view_multipliers": [
+        1.0978630326377232,
+        0.9722867074301021
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -409.8360655737705,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.00015286540584665497,
+    "best_nonzero_loss": 0.0001976644940557234,
+    "absolute_gain_best_nonzero": -4.479908820906843e-05,
+    "relative_gain_best_nonzero": -0.2930623051104713,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -6.872277080926994e-05,
+    "bwd_gain_best_nonzero": -2.0875405608866893e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "B3_L3_local_+1",
+    "group": "B",
+    "trial_type": "local",
+    "location": "L3",
+    "truth_m": 0.0,
+    "detail": {
+      "level": "B3",
+      "sign": 1,
+      "view_multipliers": [
+        1.044867521432238,
+        1.030986905536564
+      ]
+    },
+    "selected_m": 0.0,
+    "selected_center_local_m": null,
+    "raw_selected_m": 0.0,
+    "raw_selected_center_local_m": null,
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -409.8360655737705,
+      16.39344262295083
+    ],
+    "reported_change": false,
+    "sign_correct": null,
+    "distance_from_test_site_m_if_detected": null,
+    "center_error_m": null,
+    "patch_iou": null,
+    "quantization_error_m": null,
+    "signed_amplitude_error_m": null,
+    "stable_outside_truth_fraction": null,
+    "localized_sign_gate": null,
+    "registered_recovery_gate": null,
+    "false_positive": false,
+    "zero_loss": 0.00013414952364417343,
+    "best_nonzero_loss": 0.00018328860640191245,
+    "absolute_gain_best_nonzero": -4.913908275773902e-05,
+    "relative_gain_best_nonzero": -0.3663008367296077,
+    "selected_loss_improvement": 0.0,
+    "fwd_gain_best_nonzero": -7.943040793241292e-05,
+    "bwd_gain_best_nonzero": -1.8847757583065133e-05,
+    "both_views_improve": false,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L3_-2m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L3",
+    "truth_m": -2.0,
+    "detail": {},
+    "selected_m": -2.0,
+    "selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "raw_selected_m": -2.0,
+    "raw_selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593647,
+    "center_error_m": 5.522680508593647,
+    "patch_iou": 0.8855072463768116,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 9.646996747132719e-05,
+    "best_nonzero_loss": 1.6133160219332386e-05,
+    "absolute_gain_best_nonzero": 8.03368072519948e-05,
+    "relative_gain_best_nonzero": 0.832764946001174,
+    "selected_loss_improvement": 8.03368072519948e-05,
+    "fwd_gain_best_nonzero": 0.00012057440612933707,
+    "bwd_gain_best_nonzero": 4.009920837465252e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L3_+2m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L3",
+    "truth_m": 2.0,
+    "detail": {},
+    "selected_m": 2.0,
+    "selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "raw_selected_m": 2.0,
+    "raw_selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593647,
+    "center_error_m": 5.522680508593647,
+    "patch_iou": 0.8855072463768116,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 9.747403396720728e-05,
+    "best_nonzero_loss": 1.628446116676141e-05,
+    "absolute_gain_best_nonzero": 8.118957280044587e-05,
+    "relative_gain_best_nonzero": 0.8329353931095135,
+    "selected_loss_improvement": 8.118957280044587e-05,
+    "fwd_gain_best_nonzero": 0.00012093293058739272,
+    "bwd_gain_best_nonzero": 4.144621501349903e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L3_-5m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L3",
+    "truth_m": -5.0,
+    "detail": {},
+    "selected_m": -5.0,
+    "selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "raw_selected_m": -5.0,
+    "raw_selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "best_nonzero_m": -5.0,
+    "best_nonzero_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593647,
+    "center_error_m": 5.522680508593647,
+    "patch_iou": 0.8855072463768116,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.00027702125083385327,
+    "best_nonzero_loss": 4.375844547703272e-05,
+    "absolute_gain_best_nonzero": 0.00023326280535682054,
+    "relative_gain_best_nonzero": 0.8420393910383527,
+    "selected_loss_improvement": 0.00023326280535682054,
+    "fwd_gain_best_nonzero": 0.00035764748847587265,
+    "bwd_gain_best_nonzero": 0.00010887812223776845,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L3_+5m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L3",
+    "truth_m": 5.0,
+    "detail": {},
+    "selected_m": 5.0,
+    "selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "raw_selected_m": 5.0,
+    "raw_selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "best_nonzero_m": 5.0,
+    "best_nonzero_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593647,
+    "center_error_m": 5.522680508593647,
+    "patch_iou": 0.8855072463768116,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.00028490040765604254,
+    "best_nonzero_loss": 4.42114904336117e-05,
+    "absolute_gain_best_nonzero": 0.00024068891722243084,
+    "relative_gain_best_nonzero": 0.8448177354418257,
+    "selected_loss_improvement": 0.00024068891722243084,
+    "fwd_gain_best_nonzero": 0.00036673581206657737,
+    "bwd_gain_best_nonzero": 0.00011464202237828425,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L3_-10m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L3",
+    "truth_m": -10.0,
+    "detail": {},
+    "selected_m": -10.0,
+    "selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "raw_selected_m": -10.0,
+    "raw_selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "best_nonzero_m": -10.0,
+    "best_nonzero_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593647,
+    "center_error_m": 5.522680508593647,
+    "patch_iou": 0.8855072463768116,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.000562633411622536,
+    "best_nonzero_loss": 9.893974688558168e-05,
+    "absolute_gain_best_nonzero": 0.0004636936647369543,
+    "relative_gain_best_nonzero": 0.824148824364595,
+    "selected_loss_improvement": 0.0004636936647369543,
+    "fwd_gain_best_nonzero": 0.0006799162524709399,
+    "bwd_gain_best_nonzero": 0.00024747107700296865,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "C_L3_+10m",
+    "group": "C",
+    "trial_type": "on_grid",
+    "location": "L3",
+    "truth_m": 10.0,
+    "detail": {},
+    "selected_m": 10.0,
+    "selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "raw_selected_m": 10.0,
+    "raw_selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "best_nonzero_m": 10.0,
+    "best_nonzero_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593647,
+    "center_error_m": 5.522680508593647,
+    "patch_iou": 0.8855072463768116,
+    "quantization_error_m": 0.0,
+    "signed_amplitude_error_m": 0.0,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.0005968287371620423,
+    "best_nonzero_loss": 9.161340293268778e-05,
+    "absolute_gain_best_nonzero": 0.0005052153342293545,
+    "relative_gain_best_nonzero": 0.8464996786711122,
+    "selected_loss_improvement": 0.0005052153342293545,
+    "fwd_gain_best_nonzero": 0.0007547377545974449,
+    "bwd_gain_best_nonzero": 0.0002556929138612642,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "D_L3_-3.5m",
+    "group": "D",
+    "trial_type": "off_grid",
+    "location": "L3",
+    "truth_m": -3.5,
+    "detail": {},
+    "selected_m": -2.0,
+    "selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "raw_selected_m": -2.0,
+    "raw_selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "best_nonzero_m": -2.0,
+    "best_nonzero_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593647,
+    "center_error_m": 5.522680508593647,
+    "patch_iou": 0.8855072463768116,
+    "quantization_error_m": 1.5,
+    "signed_amplitude_error_m": 1.5,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.00018478926662424252,
+    "best_nonzero_loss": 8.001686542895121e-05,
+    "absolute_gain_best_nonzero": 0.00010477240119529131,
+    "relative_gain_best_nonzero": 0.5669831538881501,
+    "selected_loss_improvement": 0.00010477240119529131,
+    "fwd_gain_best_nonzero": 0.00016450932532654998,
+    "bwd_gain_best_nonzero": 4.5035477064032604e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "D_L3_+3.5m",
+    "group": "D",
+    "trial_type": "off_grid",
+    "location": "L3",
+    "truth_m": 3.5,
+    "detail": {},
+    "selected_m": 2.0,
+    "selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "raw_selected_m": 2.0,
+    "raw_selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "best_nonzero_m": 2.0,
+    "best_nonzero_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593647,
+    "center_error_m": 5.522680508593647,
+    "patch_iou": 0.8855072463768116,
+    "quantization_error_m": 1.5,
+    "signed_amplitude_error_m": -1.5,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.00018724033382203504,
+    "best_nonzero_loss": 8.123967311828495e-05,
+    "absolute_gain_best_nonzero": 0.0001060006607037501,
+    "relative_gain_best_nonzero": 0.5661208701139134,
+    "selected_loss_improvement": 0.0001060006607037501,
+    "fwd_gain_best_nonzero": 0.00016382409512354575,
+    "bwd_gain_best_nonzero": 4.8177226283954434e-05,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "D_L3_-7.5m",
+    "group": "D",
+    "trial_type": "off_grid",
+    "location": "L3",
+    "truth_m": -7.5,
+    "detail": {},
+    "selected_m": -5.0,
+    "selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "raw_selected_m": -5.0,
+    "raw_selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "best_nonzero_m": -5.0,
+    "best_nonzero_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593647,
+    "center_error_m": 5.522680508593647,
+    "patch_iou": 0.8855072463768116,
+    "quantization_error_m": 2.5,
+    "signed_amplitude_error_m": 2.5,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.0004284555871940275,
+    "best_nonzero_loss": 0.00014805473324714757,
+    "absolute_gain_best_nonzero": 0.00028040085394687994,
+    "relative_gain_best_nonzero": 0.6544455535828956,
+    "selected_loss_improvement": 0.00028040085394687994,
+    "fwd_gain_best_nonzero": 0.00043279735711849424,
+    "bwd_gain_best_nonzero": 0.0001280043507752657,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  },
+  {
+    "case_id": "D_L3_+7.5m",
+    "group": "D",
+    "trial_type": "off_grid",
+    "location": "L3",
+    "truth_m": 7.5,
+    "detail": {},
+    "selected_m": 5.0,
+    "selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "raw_selected_m": 5.0,
+    "raw_selected_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "best_nonzero_m": 5.0,
+    "best_nonzero_center_local_m": [
+      -442.62295081967216,
+      16.39344262295083
+    ],
+    "reported_change": true,
+    "sign_correct": true,
+    "distance_from_test_site_m_if_detected": 5.522680508593647,
+    "center_error_m": 5.522680508593647,
+    "patch_iou": 0.8855072463768116,
+    "quantization_error_m": 2.5,
+    "signed_amplitude_error_m": -2.5,
+    "stable_outside_truth_fraction": 0.0,
+    "localized_sign_gate": true,
+    "registered_recovery_gate": true,
+    "false_positive": null,
+    "zero_loss": 0.000447229074739486,
+    "best_nonzero_loss": 0.00015841206743489973,
+    "absolute_gain_best_nonzero": 0.0002888170073045863,
+    "relative_gain_best_nonzero": 0.6457921088266101,
+    "selected_loss_improvement": 0.0002888170073045863,
+    "fwd_gain_best_nonzero": 0.00044324400158816024,
+    "bwd_gain_best_nonzero": 0.00013439001302101237,
+    "both_views_improve": true,
+    "stable_fraction_of_false_patch": null
+  }
+]

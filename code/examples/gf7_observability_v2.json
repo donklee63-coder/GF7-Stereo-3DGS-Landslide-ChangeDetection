@@ -1,0 +1,90 @@
+{
+  "output": "../outputs/observability_gf7_v2_2026-11-26",
+  "aoi": {
+    "center_lon": 102.033611,
+    "center_lat": 30.983314,
+    "half_size_m": 500.0,
+    "utm_crs": "EPSG:32648",
+    "grid_size": 512,
+    "border_margin_m": 20.0
+  },
+  "reference_dem": "../outputs/gf7_t2_tieba_dsm_laz_v3_2026-11-24/reference/ref_dem_ellipsoid_utm_t2_full_v3.tif",
+  "reference_vertical_datum": "WGS84 ellipsoid",
+  "views": [
+    {
+      "name": "T1_FWDPAN",
+      "epoch": "T1",
+      "image": "../inputs/mini/core_area/T1_FWDPAN.tif",
+      "rpc": "../inputs/mini/core_asp/rpc_cameras/T1_FWDPAN.xml",
+      "rpc_format": "gf7_xml"
+    },
+    {
+      "name": "T1_BWDPAN",
+      "epoch": "T1",
+      "image": "../inputs/mini/core_area/T1_BWDPAN.tif",
+      "rpc": "../inputs/mini/core_asp/rpc_cameras/T1_BWDPAN.xml",
+      "rpc_format": "gf7_xml"
+    },
+    {
+      "name": "T2_FWDPAN",
+      "epoch": "T2",
+      "image": "../work/t2_ba_inputs_v3/T2_FWDPAN_TIEBA_V3.tif",
+      "rpc": "../work/t2_ba_inputs_v3/T2_FWDPAN_TIEBA_V3.rpb",
+      "rpc_format": "gf7_rpb"
+    },
+    {
+      "name": "T2_BWDPAN",
+      "epoch": "T2",
+      "image": "../work/t2_ba_inputs_v3/T2_BWDPAN_TIEBA_V3.tif",
+      "rpc": "../work/t2_ba_inputs_v3/T2_BWDPAN_TIEBA_V3.rpb",
+      "rpc_format": "gf7_rpb"
+    }
+  ],
+  "multispectral": [
+    {
+      "epoch": "T1",
+      "image": "../inputs/gf7/GF7_DLC_E102.1_N30.9_20200321_L1A0000068105/GF7_DLC_E102.1_N30.9_20200321_L1A0000068105-BWDMUX.tiff",
+      "rpc": "../inputs/gf7/GF7_DLC_E102.1_N30.9_20200321_L1A0000068105/GF7_DLC_E102.1_N30.9_20200321_L1A0000068105-BWDMUX.rpb",
+      "metadata": "../inputs/gf7/GF7_DLC_E102.1_N30.9_20200321_L1A0000068105/GF7_DLC_E102.1_N30.9_20200321_L1A0000068105.xml",
+      "band_order": ["B", "G", "R", "NIR"],
+      "utc_time": "2020-03-21T04:09:03Z",
+      "expected_solar_azimuth_deg": null,
+      "expected_solar_zenith_deg": null
+    },
+    {
+      "epoch": "T2",
+      "image": "../inputs/gf7/GF7_DLC_E102.1_N30.9_20210110_L1A0000300248/GF7_DLC_E102.1_N30.9_20210110_L1A0000300248-BWDMUX.tiff",
+      "rpc": "../inputs/gf7/GF7_DLC_E102.1_N30.9_20210110_L1A0000300248/GF7_DLC_E102.1_N30.9_20210110_L1A0000300248-BWDMUX.rpb",
+      "metadata": "../inputs/gf7/GF7_DLC_E102.1_N30.9_20210110_L1A0000300248/GF7_DLC_E102.1_N30.9_20210110_L1A0000300248.xml",
+      "band_order": ["B", "G", "R", "NIR"],
+      "utc_time": "2021-01-10T04:13:03Z",
+      "expected_solar_azimuth_deg": 161.263017,
+      "expected_solar_zenith_deg": 55.107229
+    }
+  ],
+  "pan_quality": {
+    "min_dn": 25.0,
+    "max_dn": 2040.0,
+    "local_window_px": 5,
+    "min_local_valid_fraction": 0.8,
+    "texture_floor_dn": 32.0,
+    "texture_relative_std_min": 0.02
+  },
+  "multispectral_quality": {
+    "min_dn": 20.0,
+    "max_dn": 2040.0,
+    "saturation_dn": 2040.0,
+    "snow_brightness_percentile": 70.0,
+    "snow_index_threshold": 0.25
+  },
+  "terrain_shadow": {
+    "max_distance_m": 2000.0,
+    "step_m": 20.0,
+    "minimum_cosine_incidence": 0.08,
+    "height_tolerance_m": 2.0
+  },
+  "outputs": {
+    "save_float_raster": true,
+    "overview_size": 1600
+  }
+}

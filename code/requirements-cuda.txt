@@ -1,0 +1,17 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+-r requirements-render.txt
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+gsplat==1.5.3
+ninja==1.13.2
+laspy==2.6.1
+lazrs==0.7.0
+scipy==1.18.1
+rasterio==1.5.2
+shapely==2.1.2
+pyproj==3.8.0
+opencv-python==5.1.0.95
+pillow==13.0.0
+affine==3.0.1
+requests==2.34.2
+tifffile==2026.11.16

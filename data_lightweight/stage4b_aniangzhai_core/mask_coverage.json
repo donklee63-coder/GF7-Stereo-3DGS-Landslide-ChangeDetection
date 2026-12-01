@@ -1,0 +1,12 @@
+{
+  "all_views_textured_valid": 0.8173751831054688,
+  "clear": 0.4356231689453125,
+  "shadow_fraction": 0.19008255004882812,
+  "snow_or_invalid_MUX": 0.0392303466796875,
+  "clear_pixels": 114196,
+  "region_clear_in_window": {
+    "reactivated_fig7": 0.3933452028628362,
+    "toe_fig7": 0.5385273263994261,
+    "river_reach_approximation": 0.6921280276816609
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "height_datum": "WGS84 ellipsoid",
+  "crs": "EPSG:32648",
+  "bounds_utm": [
+    216201.31199540535,
+    3431030.0910326657,
+    217201.31199540535,
+    3432030.0910326657
+  ],
+  "local_utm_ellipsoid_origin_e_n_h": [
+    216701.31199540535,
+    3431530.0910326657,
+    2465.3037109375
+  ],
+  "reference_dem": "reproduction/outputs/gf7_t2_tieba_dsm_laz_v3_2026-11-24/reference/ref_dem_ellipsoid_utm_t2_full_v3.tif",
+  "candidate": "historical DEM-anchored affine on T1 FWD",
+  "T1_FWD_historical_candidate": "reproduction/inputs/historical_affine/results.json",
+  "views": {
+    "T1_FWDPAN": {
+      "image": "reproduction/inputs/mini/core_area/T1_FWDPAN.tif",
+      "image_sha256": "474da62b0cc57c5bc029fedc1e68feafd193672b3df35e4978e96da1bc7553e0",
+      "source_rpc": "reproduction/inputs/mini/core_asp/rpc_cameras/T1_FWDPAN.xml",
+      "format": "gf7_xml",
+      "rpc_sha256": "b12e9fbac75aae0b0139e2474ce6ed1a7703b95904d2ebe16a26e2c10bb17ead",
+      "source_raster_shape": [
+        6000,
+        6000
+      ],
+      "post_rpc_affine_6000px_col_row": [
+        [
+          0.9956840283815764,
+          5.127139699345751e-05,
+          -332.75798211624664
+        ],
+        [
+          -0.05760726375295972,
+          1.0014731802781147,
+          -379.30423222988486
+        ]
+      ],
+      "pinhole_full_source_params": [
+        1256084.282249692,
+        1202819.8169593352,
+        222405.12881669748,
+        -420500.6795815303,
+        -2.9006614771639336,
+        0.34892068908117385,
+        -0.452787736875093,
+        -158668.60122579482,
+        317771.3268284375,
+        906179.2845760675
+      ],
+      "pinhole_param_order": [
+        "fx",
+        "fy",
+        "cx",
+        "cy",
+        "rx",
+        "ry",
+        "rz",
+        "tx",
+        "ty",
+        "tz"
+      ],
+      "comparison_to_composed_rpc": {
+        "count": 10000,
+        "median_px": 0.09831666906778921,
+        "p95_px": 0.3208718495943614,
+        "max_px": 0.5426879448505172,
+        "domain": "stage1 sample domain translated horizontally as a whole"
+      },
+      "ground_shift_to_source_utm_m": [
+        220.75264173879194,
+        -89.96731274647283,
+        -0.0
+      ],
+      "terrain_lookup_shift_to_source_utm_m": [
+        220.75264173879194,
+        -89.96731274647283
+      ]
+    },
+    "T1_BWDPAN": {
+      "image": "reproduction/inputs/mini/core_area/T1_BWDPAN.tif",
+      "image_sha256": "35ee82f20c2c7ec13ed920c567e64d465ed68ae13d3944f2293b91bf5147b310",
+      "source_rpc": "reproduction/inputs/mini/core_asp/rpc_cameras/T1_BWDPAN.xml",
+      "format": "gf7_xml",
+      "rpc_sha256": "32ff4258f876d635dc63ced2cb1da03062fd48e573c8701c3090e6970cb82295",
+      "source_raster_shape": [
+        6000,
+        6000
+      ],
+      "post_rpc_affine_6000px_col_row": null,
+      "pinhole_full_source_params": [
+        1488975.3038548913,
+        1493341.6887164505,
+        -123471.58537688607,
+        7329.016759899823,
+        3.023055481368082,
+        -0.34656033321311924,
+        0.12084442487197951,
+        81176.68735803869,
+        -2561.6013751785417,
+        955825.3236402407
+      ],
+      "pinhole_param_order": [
+        "fx",
+        "fy",
+        "cx",
+        "cy",
+        "rx",
+        "ry",
+        "rz",
+        "tx",
+        "ty",
+        "tz"
+      ],
+      "comparison_to_composed_rpc": {
+        "count": 10000,
+        "median_px": 0.08552424738424488,
+        "p95_px": 0.27637967456090407,
+        "max_px": 0.4149613562832682,
+        "domain": "stage1 sample domain translated horizontally as a whole"
+      },
+      "ground_shift_to_source_utm_m": [
+        220.75264173879194,
+        -89.96731274647283,
+        -0.0
+      ],
+      "terrain_lookup_shift_to_source_utm_m": [
+        220.75264173879194,
+        -89.96731274647283
+      ]
+    },
+    "T2_FWDPAN": {
+      "image": "reproduction/work/t2_ba_inputs_v3/T2_FWDPAN_TIEBA_V3.tif",
+      "image_sha256": "e935e5a46b1fc5ace47fe5e83a69cc957ef01e7412e26ac90eac75eb30ce7501",
+      "source_rpc": "reproduction/work/t2_ba_inputs_v3/T2_FWDPAN_TIEBA_V3.rpb",
+      "format": "gf7_rpb",
+      "rpc_sha256": "cb5c947ee22c6ff9933f3e6c12c58b323dee5b4cbe7c58b2ae038c2956e2b85a",
+      "source_raster_shape": [
+        6000,
+        6000
+      ],
+      "post_rpc_affine_6000px_col_row": null,
+      "pinhole_full_source_params": [
+        1184163.5634244091,
+        1149293.1118299987,
+        26905.89681148039,
+        -267632.4606480911,
+        -2.8628792424704774,
+        0.332355149914246,
+        0.01386827997980049,
+        -16857.479631242826,
+        195646.5635652298,
+        834977.4700522682
+      ],
+      "pinhole_param_order": [
+        "fx",
+        "fy",
+        "cx",
+        "cy",
+        "rx",
+        "ry",
+        "rz",
+        "tx",
+        "ty",
+        "tz"
+      ],
+      "comparison_to_composed_rpc": {
+        "count": 10000,
+        "median_px": 0.11517226062367461,
+        "p95_px": 0.35284730686670823,
+        "max_px": 0.5931945005814488
+      },
+      "ground_shift_to_source_utm_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "terrain_lookup_shift_to_source_utm_m": [
+        -0.0,
+        -0.0
+      ]
+    },
+    "T2_BWDPAN": {
+      "image": "reproduction/work/t2_ba_inputs_v3/T2_BWDPAN_TIEBA_V3.tif",
+      "image_sha256": "d057452105528bd6da4396e24f4d88ecac4ea3bc7ef6c2385e8cc31f7ae2bbaa",
+      "source_rpc": "reproduction/work/t2_ba_inputs_v3/T2_BWDPAN_TIEBA_V3.rpb",
+      "format": "gf7_rpb",
+      "rpc_sha256": "682c0070f347ac92b60b58655eb7bb075b2727eac79853941b68b06604c35b52",
+      "source_raster_shape": [
+        6000,
+        6000
+      ],
+      "post_rpc_affine_6000px_col_row": null,
+      "pinhole_full_source_params": [
+        1451517.6789706685,
+        1448254.6575500465,
+        38588.88111993263,
+        68665.40577963617,
+        3.0679874227914645,
+        -0.3610455684448088,
+        0.047464138793425786,
+        -22472.62015047348,
+        -41382.391780810976,
+        916595.597870242
+      ],
+      "pinhole_param_order": [
+        "fx",
+        "fy",
+        "cx",
+        "cy",
+        "rx",
+        "ry",
+        "rz",
+        "tx",
+        "ty",
+        "tz"
+      ],
+      "comparison_to_composed_rpc": {
+        "count": 10000,
+        "median_px": 0.09930208238731389,
+        "p95_px": 0.34106284556517996,
+        "max_px": 0.5372430422481288
+      },
+      "ground_shift_to_source_utm_m": [
+        -0.0,
+        -0.0,
+        -0.0
+      ],
+      "terrain_lookup_shift_to_source_utm_m": [
+        -0.0,
+        -0.0
+      ]
+    }
+  },
+  "schema": "gf7-stage1-horizontal-camera-bundle/aligned-v1",
+  "alignment": {
+    "stage1_camera_source": "data_lightweight/stage1_alignment_repair/camera_bundle.json",
+    "source_sha256": "c46c734227da840eca974de2d0e3c6d68f676692eba29e50bb5fae4503f5dc58",
+    "fitted_t1_ground_translation_utm_ENU_m": [
+      -220.75264173879194,
+      89.96731274647283,
+      0.0
+    ],
+    "status": "stage_1_planimetric_alignment_frozen",
+    "pinhole_convention": "camera_xyz = R @ aligned_local_UTM_xyz + t_aligned; t_aligned = t_original - R @ d",
+    "rpc_convention": "UTM horizontal coordinates in metres; append per-view ground_shift_to_source_utm_m before source RPC and then apply any source pixel affine",
+    "dem_convention": "Use the same reference DEM with per-view terrain lookup shift. For T1 sample h(E - dE, N - dN) and use that ellipsoidal height in the aligned projection.",
+    "vertical_scope": "horizontal orthorectification only; no shared three-dimensional registration is certified"
+  },
+  "reference_dem_sha256": "f13b08022d01ef85535c7e38d7aba2169ce213a7044b8c3079a44829a48ec41c"
+}

@@ -1,0 +1,16 @@
+{
+  "relative_threshold": 0.09246227967492351,
+  "calibration_block_ids": [
+    43,
+    60,
+    83
+  ],
+  "heldout_block_ids": [
+    51,
+    73
+  ],
+  "heldout_blocks_with_false_alert": 0,
+  "control_centers": 17,
+  "protocol_sha256": "84ff814b9684a3557aa2d44eeaeda342d7e2926e09fd009f20cfd9bc35e35706",
+  "frozen_before_full_area_search": true
+}

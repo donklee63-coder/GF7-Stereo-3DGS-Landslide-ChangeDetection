@@ -1,0 +1,75 @@
+{
+  "id": "stage4-real-gf7-01",
+  "client_run_date": "2026-11-30",
+  "requested_directory_date": "2026-11-29",
+  "input_dates": {
+    "T1": "2020-03-21",
+    "T2": "2021-01-10"
+  },
+  "candidate": {
+    "change_field_size": 128,
+    "radius_m": 40,
+    "center_grid": 61,
+    "min_clearance_m": 15,
+    "min_gaussians": 100,
+    "offsets": [
+      0,
+      -2,
+      2,
+      -5,
+      5,
+      -10,
+      10
+    ],
+    "min_valid_image_pixels_per_view": 25
+  },
+  "masks": {
+    "use_frozen_common_high_observability": true,
+    "snow_cloud": "archived four-band spectral exclusion from both dates",
+    "shadow": "archived terrain cast-shadow and sunlit masks plus bright DN minima in all four rebaked orthos",
+    "min_DN": [
+      245,
+      260,
+      115,
+      78
+    ],
+    "max_DN": 1950,
+    "local_score_min_projected_patch_fraction": 0.15,
+    "coverage_alpha_min": 0.6
+  },
+  "radiometry": {
+    "mode": "27 percentile-knot monotonic matching from T1 to T2 same-look orthorectified DN over development fit-point disks only",
+    "percentile_step": "2 to 98 inclusive",
+    "use_holdout": false,
+    "final_scale": "stage2 crop 2 to 98 percentiles and clip 0–1"
+  },
+  "control": {
+    "slope_max_deg": 25,
+    "slope_reference": "slope of DEM smoothed sigma 7.8125 m; 25 degrees is low relative to this valley",
+    "source": "manual reviewed stable polygons and 20 m windows of stage1 holdout stable tiepoints; exclude geometry-fit windows, suspect polygons, risk and center 150 m",
+    "block_size_m": 100,
+    "minimum_ground_control_cells_per_disk": 40,
+    "search_buffer_m": 40,
+    "min_valid_image_control_pixels_per_view": 12,
+    "spatial_partition": "sort nonempty stable blocks by numerical id; alternating IDs in sorted order to calibration and untouched control check; blocks alone are calibration units",
+    "threshold": "maximum nonnegative best-over-six two-view bottleneck score per calibration block; strict greater to pass; with too few blocks this is empirical and does not establish 5% error control",
+    "block_label_scope": "visual weak negatives, independent of E16 scores and separated from the radiometric calibration"
+  },
+  "loss": {
+    "type": "L1 + 0.18*(1-SSIM)",
+    "support": "fixed projected unit-patch footprint at 0 m; T1 appearance frozen, T2 real targets and fixed cameras",
+    "score": "minimum of the two per-view relative gain scores; keep both absolute and relative gains; nonzero must strictly beat zero in both views",
+    "sign": "positive means higher T2 than T1"
+  },
+  "evidence": {
+    "max_top_discovery_components": 5,
+    "minimum_peak_separation_m": 80,
+    "patch_ring_m": [
+      50,
+      85
+    ],
+    "vertical": "S4Net T2-DSM minus ellipsoidal reference SRTM, report raw and ring-adjusted contrasts. ASP T2 DSM reference as algorithmic cross-check only.",
+    "confirmed_geological_change": "requires independently dated cross-epoch elevation over the same patch with usable three-dimensional registration, plus consistent visual evidence; single-epoch DSM vs reference and 10 m Sentinel optical are corroboration only",
+    "diagnostic_panel": "if no high-confidence candidates, explicitly show zero and choose highest-ranked unconfirmed search patches or weak observation location; no fake positives"
+  }
+}

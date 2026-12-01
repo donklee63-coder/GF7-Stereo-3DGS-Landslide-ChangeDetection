@@ -1,0 +1,119 @@
+{
+  "id": "E15-2026-11-29-01",
+  "base": "stage2_single_epoch_audit_2026-11-29/reconstruction/static",
+  "preregistered_before_any_E15_render": true,
+  "geometry": {
+    "gaussians": 200000,
+    "aoi_m": 1000,
+    "output_grid": 512,
+    "change_grid": 128,
+    "radius_m": 40,
+    "support_unit_field_threshold": 0.5,
+    "field_axes": "row=-north, column=east, align_corners=true",
+    "initialization": "frozen Stage 2 T2 Static final checkpoint; two archived T2 fixed aligned cameras and view masks; T1 serves only as the virtual zero epoch"
+  },
+  "candidate": {
+    "center_grid": 61,
+    "minimum_e14_clearance_m": 15,
+    "min_effective_40m_gaussians": 100,
+    "amplitudes_m": [
+      0,
+      -2,
+      2,
+      -5,
+      5,
+      -10,
+      10
+    ],
+    "zero_is_unique_centerless": true,
+    "mask_source": "E14 frozen common high-observability design, with actual Stage 2 training masks for losses",
+    "loss": "mean over both views of masked RGB L1 + 0.18*(1-SSIM), standard 11x11 Gaussian window; normalized DN"
+  },
+  "decision": {
+    "raw_best": "minimum loss, prefer zero on ties up to 1e-9",
+    "floor_absolute_gain": 0.000001,
+    "floor_relative_gain": 0.02,
+    "relative_gain_formula": "(L0-L_best_nonzero)/max(L0,1e-12)",
+    "max_location_error_m": 25,
+    "min_iou": 0.5,
+    "max_stable_outside_truth_fraction": 0.01,
+    "truth_buffer_m": 15,
+    "on_grid_max_amplitude_error_m": 5,
+    "scope": "These thresholds are fixed before rendering."
+  },
+  "A": {
+    "exact_anchor": 1,
+    "reported_separately": true,
+    "noise_replicates_per_location": 4,
+    "pose_noise_replicates_per_location": 4,
+    "noise_sigma_outside": 0.0005,
+    "additional_local_noise_sigma": 0.0015,
+    "pose_max_principal_point_shift_per_axis_training_px": 0.2,
+    "seed": 2026112915,
+    "description": "sigma = outside + additional times rasterized unit-field footprint; pose-and-noise replicates use each view's independent uniform [-0.2,+0.2] px principal-point offsets"
+  },
+  "B": {
+    "levels": [
+      {
+        "tag": "B1",
+        "brightness": 0.005,
+        "contrast": 0.01
+      },
+      {
+        "tag": "B2",
+        "brightness": 0.015,
+        "contrast": 0.03
+      },
+      {
+        "tag": "B3",
+        "brightness": 0.025,
+        "contrast": 0.05
+      }
+    ],
+    "scopes": [
+      "global",
+      "local"
+    ],
+    "polarities": [
+      -1,
+      1
+    ],
+    "contrast_pivot": 0.4,
+    "view_multiplier_uniform": [
+      0.9,
+      1.1
+    ],
+    "seed": 2026112951,
+    "formula": "clamp(base + perturbation_weight * polarity * view_multiplier * (brightness + contrast*(base-0.4)),0,1); local perturbation_weight is the rendered unit-field footprint"
+  },
+  "C": {
+    "truth_m": [
+      -2,
+      2,
+      -5,
+      5,
+      -10,
+      10
+    ],
+    "locations_from": "examples/gf7_candidate_multilocation_v1.json",
+    "target_nuisance": "none"
+  },
+  "D": {
+    "truth_m": [
+      -3.5,
+      3.5,
+      -7.5,
+      7.5
+    ],
+    "locations_from": "examples/gf7_candidate_multilocation_v1.json",
+    "target_nuisance": "none"
+  },
+  "criterion": {
+    "detection": "registered decision returns a nonzero candidate",
+    "fpr": "nonzero trials / all geometry-zero perturbation trials in group; exact sentinel separately",
+    "correct_sign": "correct sign counted over all trials, zero counts incorrect",
+    "quantization_error": "absolute selected minus injected height; report among detections and all trials",
+    "mdl": "lowest tested on-grid absolute amplitude that yields 6/6 detections with correct sign, <=25 m center error, >=0.5 IoU, <=5 m amplitude error and <=1% stable-outside-buffer fraction, at this and all higher tested on-grid amplitudes, conditional on A and B overall FPR point estimate <=5%; report 95% Wilson intervals and note spatial/renderer dependence",
+    "radiometric_boundary": "strongest fully tested severity with FPR <=5% at it and all lower severities in the same scope; report raw winner and screened FPR separately; does not test sensitivity under joint radiometric/geometric change"
+  }
+}

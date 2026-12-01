@@ -1,0 +1,62 @@
+{
+  "id": "E15-2026-11-29-01",
+  "result": "completed",
+  "preregistration_sha256": "c4ba3e6567811050ae62d1acd23200324c4a6b36c7437a6533464645216d75b5",
+  "file_sha256": {
+    "all_trials.csv": "19d55983e1e13b4754082f0c1b5dc307dbb19908a2ccfcd48b23b77a9e6ca891",
+    "all_trials.json": "887782dd2e64d01d1cc37fd3fd93880670c62b40d5072dda52840b90ede04857",
+    "candidates.json": "4eddf20835eab87ecf403f193d8cd4c36c7d3149f787695cf2c7d0272cbbcb5c",
+    "example_targets/A_exact_T2_BWDPAN.png": "f84918624394867e0bcd06ec5f5b0d85a79da7975978482040b9009269a2b56c",
+    "example_targets/A_exact_T2_FWDPAN.png": "e981895887aea353884447070ba645b2872a72eb53f5a701ff09bfee8470ced7",
+    "example_targets/B3_L1_global_+1_T2_BWDPAN.png": "b10e75e42180e799ce89da4263be746b5614c04b57c98950cc926df41c5f450b",
+    "example_targets/B3_L1_global_+1_T2_FWDPAN.png": "7acf43b17b515f0c6054c0f384182500fb90374479ea51ba96bbc994dfa53ccd",
+    "example_targets/B3_L1_local_+1_T2_BWDPAN.png": "9f6acc05d0f3aeffbf2e6aeee38a3db279e49a76bd6337ea11d472302db88da6",
+    "example_targets/B3_L1_local_+1_T2_FWDPAN.png": "19a818c6ad3b5810583ba78bee9a68fb19b8ebed32fbf381435bb6625c5d0f3f",
+    "example_targets/C_L1_+10m_T2_BWDPAN.png": "421dc53c515d28cb454bbfefd0259502d698a90c653c86a8c8b6d87839a0eeb5",
+    "example_targets/C_L1_+10m_T2_FWDPAN.png": "2b3f8d9cedcac20e7f5cb3b715e7db6cd01d005d9ed1354f945b456b906a6972",
+    "example_targets/C_L1_+2m_T2_BWDPAN.png": "dff0934d6bb45e3f3b1da06d84af840a20b858168cce33c7e0f0244fee0dfb2a",
+    "example_targets/C_L1_+2m_T2_FWDPAN.png": "0dab4afb5e5929b0d2c9ef0b02e7ff37af2b1986bfba396c8987d3b587e56f1e",
+    "example_targets/D_L1_+3.5m_T2_BWDPAN.png": "2fa82688bb54c778d12a0fd728d602ac24383d59ab9db46381ddfa047f04fc5d",
+    "example_targets/D_L1_+3.5m_T2_FWDPAN.png": "017b8201eb4b027f33131d4f8c82b2cf0677010576080d3145b8ac9bf03c6ee8",
+    "execution_evidence.json": "d938377565237e87d8f427b7fd26936f03af59e27464458d40a3e06146f6271e",
+    "experiment_summary.json": "3f93a9ee1bec237ec45b7077ae478eda789adc3312804be316bdf08c15bb53c9",
+    "field_geometry_evidence.npz": "fe4dae256cb9d38b7e680f87938c421ff87bbd07f700e9532f8d6a5806d5f2c8",
+    "preregistered_protocol.json": "c4ba3e6567811050ae62d1acd23200324c4a6b36c7437a6533464645216d75b5",
+    "reference_base/dataset.npz": "c6ce4f8d3523c013f8cc1de7711ceba7377174d0c09732b4336bf90cef659352",
+    "reference_base/height_observed_static.tif": "76900b540b602e915b9774fb933d8021def7ec8d5dee023114a231e01859e004",
+    "reference_base/load_options.json": "50e598481431738db4347ddf75d1565a000bdb64fb59f45834f660c552cc6816",
+    "reference_base/provenance.json": "554eea4cb226e0e5cb634e718643c5189164b2d97cbb1629b1fcd9d8813aadfa",
+    "reference_base/run_config.json": "14cd434e209bafe269df14b9b03b37a4193ee44b7e4a70f7d0852569a41c2289",
+    "reference_base/scene.json": "27a1c0f38f7c4aa9b2ee633ec521a18eefdc8c26f4d7f95ef3cdf61bbc349474",
+    "reference_base/shared_final.pt": "7973174f2dd7fc4d99afb07bd180ad6275b13affaf1ea17e5f8ad5e772a90b04",
+    "report.md": "4ed576a1a803c6fd0d1b65103a15a2dd85cea270d6b7ad065b8b2dfdeaf81133",
+    "reproduce/e15_base.py": "290fc7e3e3e819ed4f1df732857f426f2efee228b3388c0fb14f481b1e27a5f5",
+    "reproduce/plot_e15.py": "6d398ba6e3822b5e10c23688e2ed45430b222f064e954e3b68cf9db4f8b1ac41",
+    "reproduce/run_e15.py": "eaf10a924eb63b41486a836b04565ea10819b21e6377fc6cb39816873409d77b",
+    "reproduce/summarize_e15.py": "20397051f6877542d698690c6858a3615a1fd0ef5620b0ae16abe43d3d181f40",
+    "reproduce/verify_e15.py": "010f49d814aa32b4b2944f8ab8d6cd6c99c9d9aa229ea3dd1b4451de0b6ab548",
+    "score_matrix.npz": "a8b64c24abab354ae5c1024f75958fcbe298d8374304f1ba2c42e2dfaad68336",
+    "stage3_detection_limit_summary.png": "14329f9e2ff141c3e91f9941335abaaef18996443c5fb38f7a86f289c9231531",
+    "trial_controls.json": "814f06abce5770c8b79001685dcdb788239d35dc24d98a91db62990a319506cb"
+  },
+  "score_matrix_dimensions": [
+    427,
+    91,
+    2
+  ],
+  "summary_png_dimensions": [
+    5358,
+    3581
+  ],
+  "static_height_reference_shape": [
+    512,
+    512
+  ],
+  "historical_outputs_checks": {
+    "formal_v3_files": 81,
+    "E14_files": 37,
+    "stage2_manifest_files": 17,
+    "phase_1_planimetric_freeze_files": 7
+  },
+  "max_absolute_difference_vs_native_full_image_scorer": 1.3068129068238496e-08
+}

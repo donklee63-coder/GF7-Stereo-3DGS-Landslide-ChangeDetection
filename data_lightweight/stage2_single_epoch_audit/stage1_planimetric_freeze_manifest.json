@@ -1,0 +1,35 @@
+{
+  "status": "stage1_planimetric_alignment_frozen",
+  "closed_scope": "2D orthorectification with translated terrain lookup; same-grid 3D datum and elevation acceptance are open",
+  "source_experiment": "stage1_alignment_repair_2026-11-29",
+  "translation_ENU_m": [
+    -220.75264173879194,
+    89.96731274647283,
+    0.0
+  ],
+  "without_post_warp": {
+    "BWD": {
+      "n": 10,
+      "median_E": -6.3379134814749705,
+      "median_N": -1.1941757793538272,
+      "rmse": 10.483186307859663,
+      "p95": 15.13897492452897
+    },
+    "FWD": {
+      "n": 8,
+      "median_E": -1.5647254823270487,
+      "median_N": 2.226872538914904,
+      "rmse": 14.367116729616784,
+      "p95": 26.534325498421545
+    }
+  },
+  "files": {
+    "camera_bundle_aligned.json": "c19e57a47334a43e8b8178e5440abb835f3043581e849a202e33d1d4b4eee809",
+    "aligned_holdout_verification.json": "59939d8e1b06073664cc7fcfbb2ab6d554d2193872beae78780466b9bb930125",
+    "aligned_holdout_tiepoints.csv": "7fd118309b9bf3f79dd218dbfe47517715154c5c724b9d9596ec9679a8031f69",
+    "aligned_orthos/T1_FWDPAN.tif": "7cccbfca19c354d4f7586c7e5f2a8a019dd56e6e9c80f983324007076f86baf7",
+    "aligned_orthos/T1_BWDPAN.tif": "2258a31a9cd1aa4b4320f9b8e6c49e6b3f7cf33d6b1d3b437902afe70211dea5",
+    "aligned_orthos/T2_FWDPAN.tif": "d910f8678806d035039201b0fafa20c7b1a36145a91d6cdaa2a4eee3ffbfc001",
+    "aligned_orthos/T2_BWDPAN.tif": "b80cfa95235cbd261426960cb591d50cf39fc5db50550a9eac9393c89289cf3e"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "views": [
+    {
+      "view": "FWD",
+      "score_pixels": 16324,
+      "zero_mask_loss": 0.27221429347991943
+    },
+    {
+      "view": "BWD",
+      "score_pixels": 19606,
+      "zero_mask_loss": 0.2641344666481018
+    }
+  ],
+  "ground_clear_pixels": 72267,
+  "stable_ground_pixels": 2743
+}

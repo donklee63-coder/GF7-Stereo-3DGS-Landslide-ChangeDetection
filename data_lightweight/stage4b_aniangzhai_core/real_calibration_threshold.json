@@ -1,0 +1,19 @@
+{
+  "relative_threshold": 0.0012370142942703707,
+  "provisional_calibration_estimate": 0.0012370142942703707,
+  "eligible_control_centers": 20,
+  "excluded_control_centers": 25,
+  "source_view_pixel_floor": 100,
+  "calibration_block_ids": [
+    6,
+    98
+  ],
+  "heldout_block_ids": [
+    18,
+    99
+  ],
+  "heldout_blocks_with_false_alert": 0,
+  "control_centers": 20,
+  "protocol_sha256": "d9f6767200f950ffb3eb17941c59a4c954d456213b0ecf33ccd3de84d65f7635",
+  "frozen_before_full_area_search": true
+}

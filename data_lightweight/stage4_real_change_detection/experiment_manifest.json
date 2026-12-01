@@ -1,0 +1,58 @@
+{
+  "experiment_id": "stage4-real-gf7-01",
+  "result": "no_candidate_above_real_control_threshold",
+  "historical_hashes_verified": {
+    "v3": 81,
+    "E14": 37,
+    "phase1_aligned": 7,
+    "stage2": 17,
+    "E15": 35
+  },
+  "protocol_sha256": "84ff814b9684a3557aa2d44eeaeda342d7e2926e09fd009f20cfd9bc35e35706",
+  "threshold_sha256": "f89ec3b02da0e0c04adfcc3b9604af5e1a0fbeaf416f3827eecaf20a16e5f19a",
+  "figures": {
+    "stage4_real_change_validation.png": [
+      5565,
+      3710
+    ],
+    "all_top_candidate_slices.png": [
+      3570,
+      3150
+    ]
+  },
+  "files_sha256": {
+    "all_candidate_scores.csv": "9c3a810389703ee1362f3358c699a6574d85c66f8a512a497c2d1917c018a90a",
+    "all_top_candidate_slices.png": "4367830af8759e4f465e5cdf4ffdc583221d343ee835b8b3367d505b37ef4c06",
+    "candidate_centers.csv": "67e9c9be46ccc0616b9d5e419c69fb7025cc41c316bd72b6d0544238b54d25db",
+    "candidate_score_grid.tif": "96a7ade8967349cacd2ac372b7af670d566fd92bbaff01cda3184224e87b6454",
+    "clean_common_observability.tif": "32b6c06f0cab981513bf6b6ec115486ccccc5ef5e115b453edb1ce4cf08bd0fb",
+    "control_block_maxima.csv": "41ba5ae498d1ed6b8fdbdfccbea80050fdcd187461c8a42a71fc4b2c74b51729",
+    "control_scores.csv": "31e3ea41629ef2e395c95815bf4209b241f84aaf24838ed405968a520cd4b728",
+    "high_confidence_terrain_change.geojson": "c3311fccb903ee2126af2cf493ed98daa5daa7b7962f5344a25e397e46cbd3c4",
+    "high_confidence_terrain_change.tif": "793ae2b6a3e0f1ff92f44c4199c434cb5133f27e04696ce2b94297a012f3ecaf",
+    "input_provenance.json": "23f91bc63030822f1869b669128eca807938b0c27f2ecb067334bde94674dde9",
+    "multisource_evidence.json": "9f114c45ba1a1834d4ac03e78cf16bbfa97f230b790039b0a41f4660b5cd54dc",
+    "multisource_plot_data.npz": "8da94d758e11dc2a321104fed967a8f8cd13bb7fb0a3084b160a61dbeb5328f5",
+    "prepared_ground.npz": "9cda6d02b0bb65081f5d411b977bde9fc854b557e62afe7f422f200a195c9ccb",
+    "preregistered_protocol.json": "84ff814b9684a3557aa2d44eeaeda342d7e2926e09fd009f20cfd9bc35e35706",
+    "radiometry.json": "2f74bf0c54074dfc7a7385d354a8ea498968cee2f24ef8b23ea438342495f5ee",
+    "real_calibration_threshold.json": "f89ec3b02da0e0c04adfcc3b9604af5e1a0fbeaf416f3827eecaf20a16e5f19a",
+    "real_renderer_evidence.npz": "d5bf5d041d24d4a45ee70ea87ed8722289c5e110a910377b0da5ff8ff37c4e1f",
+    "report.md": "27d2ee201983607b6320ef24ebc0be976f272697b5e2ca4260f6fa77b20cd208",
+    "reproduce/multisource.py": "8fe4913fab90ec048a5f428565afdea550e286f7f01a2cc00fa21641ff4ccd9a",
+    "reproduce/plot.py": "6fdcbf4c7d59b75760c4eed1a51be79aff518bcdd88db7d731de8f1bed22996e",
+    "reproduce/prepare.py": "504fcc92d442354c7696221a4ea9860eb4eba75cec85217775bab6387a6ae5a5",
+    "reproduce/run.py": "fd6b53178c369e5510cb4c422b76627e00f61a1d8b85d7cdc803dee034673c94",
+    "reproduce/verify.py": "6e00fb62b78f6bfac855a23f868a8947a63203e33c61517a5b5735979f066cf4",
+    "score_support.json": "80964ce5a09d7210c949233b6355269730712b0a3f54dafe19adb9b1360b7144",
+    "search_results.json": "1fb1258e989cfe6b5ae710e8d00a65856dc5c2af5fdd8a95a5c8e6cb5015343e",
+    "Sentinel2_NDVI_August_minus_April.tif": "bcfb5bd7440b4b8b1dd22de7f9652431084284a776735e3104fa629c3ed149dd",
+    "source_locations.json": "7b19d80c5db031d5e4636a70f54b87793e00235e6b0cccd73ddee449d126da97",
+    "stable_control_ground.tif": "1ae3020d37f46f2c66d7535ed26d2a164e1a18272c74c38d6209f8670164a45a",
+    "stage4_real_change_validation.png": "c20cb8858dbf72f8d0b670d0b20c2746aa11f7c6659cee16be00da6816298ad8",
+    "T2_ASP_minus_reference_DEM.tif": "0aa207a991fdeeccb6eb78a3aefbdd4fcefff9ed0a85caa05d936e18e5905b3d",
+    "T2_S4Net_minus_reference_DEM.tif": "114b82f67ac24027e09c4a481d4dfc6295dff9c392a2e2cd97fd9057f5dfc75e",
+    "top_candidate_evidence.csv": "cd78d67d42c7aa2c23f4ad62d2f2e205af8e160f3a669401661cfe5ae7113a5e",
+    "unconfirmed_top_patches.geojson": "37cd119a66fc9a09aeaa0dfc1cb17b3f757078b28a7bafa64c87dfab9c00342d"
+  }
+}

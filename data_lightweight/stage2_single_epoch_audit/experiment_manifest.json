@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "experiment_id": "stage2-2026-11-29-01",
+  "comparison": "T2 equal initialization and schedule with fixed count vs screen-space gradient densification",
+  "git_head": "8e9b3992d30f6d030f2eddc561bc359a36fc5d80",
+  "source_v3_frozen_files_verified": 81,
+  "historical_input_sha256": {
+    "data_lightweight/stage1_alignment_repair/camera_bundle.json": "c46c734227da840eca974de2d0e3c6d68f676692eba29e50bb5fae4503f5dc58",
+    "data_lightweight/stage1_alignment_repair/repaired_tiepoints.csv": "75f1653e86d92aba3baa0ba47efed0d0d500fb462fdd61d99ad76adce406f914",
+    "data_lightweight/stage1_alignment_repair/xy_metrics.json": "815463037074accbba01f212ca94d5f156fea150912dbe564c2adb43215211e8"
+  },
+  "figure_pixel_dimensions": [
+    5076,
+    3440
+  ],
+  "files": {
+    "stage2_static_vs_dynamic.png": "93c86bbf60c77b55ccf73c1771811af265a3b7bc289e3a42fbb94d7c07579bdd",
+    "stage2_metrics.json": "b43b28ee8277a21a0689d47e18a665f670da5042444e7c012566d5f9e1410ec0",
+    "height_observed_static.tif": "76900b540b602e915b9774fb933d8021def7ec8d5dee023114a231e01859e004",
+    "height_observed_dynamic.tif": "abaa3dc69253a36fd715b73f0b2bf3e84999c6b9935c39c27612d7618ff6e057",
+    "reconstruction/run_config.json": "3b488cbf486cc59e256b881b69e656dbd51c4b610272b56d79bf0e0671685d84",
+    "reconstruction/static_report.json": "e86b2ca9d7ee683cffab19dd1bc03a3366b57d73f888b4dc1376f101b8110e3e",
+    "reconstruction/dynamic_report.json": "5c54b030926fdf27f05f6fdd57671d978a983326e1d5b50e1c65718b4f473930",
+    "reconstruction/gradient_densification_log.json": "d703813141c324d22dc1302fd78a57c46b7065e7ec77c5475499166d8223c458",
+    "stage1_planimetric_freeze_manifest.json": "4415a9ec7895d618f5cdd6e7df84366e764c71e57af3fa13d8cb8afb3a45c4e5",
+    "figure_evidence.npz": "3600c153414134ec20473e8b66a8ca0342abc10e155b92c34dc651af60059aa6",
+    "reproduce/aligned_bundle.py": "b28aa660dda314c300c1e0b9243dbd4de83231dfac09bd4e17553c8b48d48ac7",
+    "reproduce/analyze_stage2.py": "831e233651e33fc45a4cc57a4e083429ddb16ec2ab6b37600df91ad5817ef3b2",
+    "reproduce/plot_stage2.py": "03807784e079900d1b75521cbf8f821415eeb51d509287f144d02ea905860760",
+    "reproduce/train_stage2.py": "f2b58eef33331b318e1f9f31a93cefdaa3bc3565af018ad46faca339f066063b",
+    "reproduce/verify_alignment.py": "b4ae10fd04f9f69f761ebddd20924ae49232ad9dac9af7342de2783e05776322",
+    "reproduce/verify_stage2.py": "ccf45a3583f0d85639e765db426f9ee0f944c168b26b64c0a2f484c77018d13c",
+    "report.md": "b755f5be067abaede1d84d471b58942da4c0c2c4ade64af93210e38d28557167"
+  }
+}

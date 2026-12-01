@@ -1,0 +1,33 @@
+{
+  "window_utm": [
+    215423.5721365784,
+    3430474.4881436448,
+    216423.5721365784,
+    3431474.4881436448
+  ],
+  "center_lon_lat": [
+    102.025632063991,
+    30.978120221862024
+  ],
+  "pixel_m": 1.953125,
+  "literature_proxy_area_or_reference_reach_inside": {
+    "reactivated_fig7": 0.9725563165142075,
+    "toe_fig7": 0.9969724020243693,
+    "river_reach_approximation": 0.59823507628527
+  },
+  "published_fig7_proxy_bounds_utm": [
+    215438.7816820176,
+    3430450.560017189,
+    216525.5254370821,
+    3431466.494078355
+  ],
+  "published_point_inside": true,
+  "all_four_source_inside_in_window": 1.0,
+  "region_four_view_valid_fraction_in_window": {
+    "reactivated_fig7": 1.0,
+    "toe_fig7": 1.0,
+    "river_reach_approximation": 1.0
+  },
+  "reference_point_distance_to_window_edges_m": 346.6689342438767,
+  "proxy_status": "Approximate digitization of published Fig. 7 with 2 longitude/latitude ticks, no surveyed deposit boundary"
+}

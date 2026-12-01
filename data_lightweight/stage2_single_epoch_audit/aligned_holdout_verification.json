@@ -1,0 +1,45 @@
+{
+  "alignment_without_post_warp": {
+    "BWD": {
+      "n": 10,
+      "median_E": -6.3379134814749705,
+      "median_N": -1.1941757793538272,
+      "rmse": 10.483186307859663,
+      "p95": 15.13897492452897
+    },
+    "FWD": {
+      "n": 8,
+      "median_E": -1.5647254823270487,
+      "median_N": 2.226872538914904,
+      "rmse": 14.367116729616784,
+      "p95": 26.534325498421545
+    }
+  },
+  "images": {
+    "T1_FWDPAN": {
+      "pinhole_extrinsic_identity_max_axis_px": 1.7462298274040222e-10,
+      "pinhole_vs_wrapped_rpc_p95_px": 0.32087184959474435,
+      "ortho_valid_fraction": 1.0
+    },
+    "T1_BWDPAN": {
+      "pinhole_extrinsic_identity_max_axis_px": 5.820766091346741e-11,
+      "pinhole_vs_wrapped_rpc_p95_px": 0.2763796745824226,
+      "ortho_valid_fraction": 1.0
+    },
+    "T2_FWDPAN": {
+      "pinhole_extrinsic_identity_max_axis_px": 0.0,
+      "pinhole_vs_wrapped_rpc_p95_px": 0.35284730686670823,
+      "ortho_valid_fraction": 1.0
+    },
+    "T2_BWDPAN": {
+      "pinhole_extrinsic_identity_max_axis_px": 0.0,
+      "pinhole_vs_wrapped_rpc_p95_px": 0.34106284556517996,
+      "ortho_valid_fraction": 1.0
+    }
+  },
+  "stage1_fixed_points_path": "data_lightweight/stage1_alignment_repair/repaired_tiepoints.csv",
+  "stage1_fixed_points_sha256": "75f1653e86d92aba3baa0ba47efed0d0d500fb462fdd61d99ad76adce406f914",
+  "resolution_m": 1,
+  "image_raster_shift_applied": false,
+  "terrain_condition": "T1 lookup uses the aligned horizontal transform's pull-back. T2 uses the reference DEM directly. This is a planimetric mapping, not a validated common 3D terrain."
+}

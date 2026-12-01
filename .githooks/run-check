@@ -1,0 +1,12 @@
+#!/bin/sh
+if command -v python3 >/dev/null 2>&1 && python3 -c 'import sys; sys.exit(sys.version_info < (3, 10))' >/dev/null 2>&1; then
+    exec python3 code/check_git_payload.py "$1"
+fi
+if command -v python >/dev/null 2>&1 && python -c 'import sys; sys.exit(sys.version_info < (3, 10))' >/dev/null 2>&1; then
+    exec python code/check_git_payload.py "$1"
+fi
+if command -v py >/dev/null 2>&1 && py -3 -c 'import sys; sys.exit(sys.version_info < (3, 10))' >/dev/null 2>&1; then
+    exec py -3 code/check_git_payload.py "$1"
+fi
+echo 'Git payload check requires Python 3.10 or newer on PATH.' >&2
+exit 1

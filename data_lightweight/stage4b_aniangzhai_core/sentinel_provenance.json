@@ -1,0 +1,39 @@
+{
+  "source": "public COG native 10 m optical bands, SCL 20 m restricted to class 4/5 in both epochs",
+  "effective_pixel_m": 10,
+  "Tpre": "2020-04-14",
+  "Tpost": "2020-08-27",
+  "finite_fraction": 0.898,
+  "bands": {
+    "pre_B04": {
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/47/R/QQ/2020/4/S2A_47RQQ_20200414_1_L2A/B04.tif",
+      "native_pixel_m": 10.0,
+      "remote_range_requests": 2
+    },
+    "pre_B08": {
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/47/R/QQ/2020/4/S2A_47RQQ_20200414_1_L2A/B08.tif",
+      "native_pixel_m": 10.0,
+      "remote_range_requests": 2
+    },
+    "pre_SCL": {
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/47/R/QQ/2020/4/S2A_47RQQ_20200414_1_L2A/SCL.tif",
+      "native_pixel_m": 20.0,
+      "remote_range_requests": 2
+    },
+    "post_B04": {
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/47/R/QQ/2020/8/S2B_47RQQ_20200827_1_L2A/B04.tif",
+      "native_pixel_m": 10.0,
+      "remote_range_requests": 2
+    },
+    "post_B08": {
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/47/R/QQ/2020/8/S2B_47RQQ_20200827_1_L2A/B08.tif",
+      "native_pixel_m": 10.0,
+      "remote_range_requests": 2
+    },
+    "post_SCL": {
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/47/R/QQ/2020/8/S2B_47RQQ_20200827_1_L2A/SCL.tif",
+      "native_pixel_m": 20.0,
+      "remote_range_requests": 2
+    }
+  }
+}

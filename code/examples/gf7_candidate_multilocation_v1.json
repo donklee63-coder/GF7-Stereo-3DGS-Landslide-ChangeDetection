@@ -1,0 +1,53 @@
+{
+  "output": "../outputs/candidate_multilocation_gf7_e14_2026-11-27",
+  "base_run": "../outputs/gf7_change_full_stable_c64_2026-11-27",
+  "observability_mask": "../outputs/observability_gf7_v2_2026-11-26/masks/common_high_observability.tif",
+  "stable_prior": "../outputs/stable_prior_gf7_v1_2026-11-26/stable_prior.tif",
+  "checkpoint": "shared_temporal/checkpoints/shared_final.pt",
+  "prepared_dataset": "shared_temporal/prepare/dataset.npz",
+  "prepared_scene": "shared_temporal/prepare/scene.json",
+  "run_config": "shared_temporal/run_config.json",
+  "device": "cuda",
+  "change_grid_size": 128,
+  "candidate_grid_size": 61,
+  "minimum_observability_clearance_m": 15.0,
+  "minimum_patch_gaussian_count": 100,
+  "candidate_rendering": "change_field",
+  "candidate_offsets_m": [
+    -10.0,
+    -5.0,
+    5.0,
+    10.0
+  ],
+  "signed_changes_m": [
+    10.0,
+    -10.0
+  ],
+  "truth_centers_local_m": [
+    {
+      "id": "L1",
+      "center_local_m": [-176.22786885245902, -265.9950819672131]
+    },
+    {
+      "id": "L2",
+      "center_local_m": [200.82131147540983, -397.14262295081966]
+    },
+    {
+      "id": "L3",
+      "center_local_m": [-438.52295081967216, 12.69344262295083]
+    }
+  ],
+  "top_k": 50,
+  "stable_gate_mode": "outside_truth_buffer",
+  "stable_truth_buffer_m": 15.0,
+  "patch": {
+    "radius_m": 40.0,
+    "selection": "independent_multilocation_high_observability"
+  },
+  "gate": {
+    "maximum_center_error_m": 25.0,
+    "maximum_offset_error_m": 5.0,
+    "minimum_patch_iou": 0.5,
+    "maximum_stable_fraction": 0.01
+  }
+}
