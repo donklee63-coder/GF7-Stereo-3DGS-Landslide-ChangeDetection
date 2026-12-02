@@ -1,3 +1,12 @@
+# Flags or no arguments run the portable audit. Explicit positional arguments keep the reconstruction interface.
+if __name__ == "__main__":
+    import sys
+    from pathlib import Path
+
+    if len(sys.argv) == 1 or sys.argv[1].startswith("-"):
+        import runpy
+        runpy.run_path(str(Path(__file__).resolve().parents[2] / "verify_lightweight.py"), run_name="__main__")
+
 import csv,hashlib,json,sys,subprocess
 from pathlib import Path
 import numpy as np,rasterio

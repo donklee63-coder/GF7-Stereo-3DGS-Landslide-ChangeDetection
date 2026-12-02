@@ -1,12 +1,19 @@
 """Recompute the public evidence checks using only Python's standard library."""
 
+import argparse
 import csv
-import hashlib
+import os
 import json
 import math
 import sys
 from pathlib import Path
 
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from verify_archive import full_local, public_integrity
+from verify_spatial import verify as verify_spatial
 
 DATA = Path(__file__).resolve().parents[1] / "data_lightweight"
 
@@ -23,12 +30,6 @@ def read_csv(file):
 def require(condition, label):
     if not condition:
         raise ValueError(label)
-
-
-def features(file):
-    collection = read_json(file)
-    require(collection["type"] == "FeatureCollection", file.name)
-    return collection["features"]
 
 
 def verify_geometry():
@@ -58,7 +59,7 @@ def verify_geometry():
         rmses[view] = rmse
     require(f"{rmses['FWD']:.2f}" == "14.37" and f"{rmses['BWD']:.2f}" == "10.48",
             "stage 1: README holdout figures")
-    print(f"Stage 1: 31 ties, {max(p95):.3f} px max pinhole P95, "
+    print(f"Stage 1 PASS | 31 ties, {max(p95):.3f} px max pinhole P95, "
           f"holdout RMSE {rmses['FWD']:.2f}/{rmses['BWD']:.2f} m (FWD/BWD)")
 
 
@@ -76,7 +77,7 @@ def verify_single_epoch():
             "stage 2: common support size")
     require([f"{mae:.2f}" for mae in maes] == ["2.08", "2.86"], "stage 2: README DEM MAEs")
     require([f"{gain:.2f}" for gain in gains] == ["8.13", "8.20"], "stage 2: README PSNR gains")
-    print(f"Stage 2: 200,000/399,999 Gaussians, masked PSNR gains {gains[0]:.2f}/{gains[1]:.2f} dB, "
+    print(f"Stage 2 PASS | 200,000/399,999 Gaussians, masked PSNR gains {gains[0]:.2f}/{gains[1]:.2f} dB, "
           f"common-cell DEM MAE {maes[0]:.2f}/{maes[1]:.2f} m")
 
 
@@ -104,7 +105,7 @@ def verify_synthetic():
     mdl = min(levels)
     expected = read_json(stage / "experiment_summary.json")["MDL"]["passes_registered_joint_mdl_m"]
     require(mdl == expected == 2, "stage 3: minimum tested detectable amplitude")
-    print(f"Stage 3: {len(trials)} trials, {false_positives}/{len(controls)} perturbed controls flagged, "
+    print(f"Stage 3 PASS | {len(trials)} trials, {false_positives}/{len(controls)} perturbed controls flagged, "
           f"synthetic MDL {mdl:g} m at 40 m radius")
 
 
@@ -112,9 +113,32 @@ def verify_real_window(stage):
     calibration = read_json(stage / "real_calibration_threshold.json")
     blocks = read_csv(stage / "control_block_maxima.csv")
     centers = read_csv(stage / "candidate_centers.csv")
-    protocol = (stage / "preregistered_protocol.json").read_bytes()
-    require(hashlib.sha256(protocol).hexdigest() == calibration["protocol_sha256"],
-            f"{stage.name}: preregistration checksum")
+    archive = read_json(stage / "experiment_manifest.json")
+    protocol = read_json(stage / "preregistered_protocol.json")
+    require(archive["protocol_sha256"] == calibration["protocol_sha256"],
+            f"{stage.name}: historical protocol identity")
+    scores = read_csv(stage / "all_candidate_scores.csv")
+    states = {}
+    for row in scores:
+        center, height = int(row["center_id"]), int(row["height_m"])
+        bucket = states.setdefault(center, {})
+        require(height not in bucket, f"{stage.name}: duplicate candidate {center}/{height}")
+        by_view = []
+        for view in ("FWD", "BWD"):
+            zero, loss = float(row[view+"_zero_loss"]), float(row[view+"_loss"])
+            gain = (zero - loss) / max(zero, 1e-8)
+            require(math.isclose(gain, float(row[view+"_relative_gain"]), abs_tol=1e-10),
+                    f"{stage.name}: candidate loss/gain mismatch")
+            by_view.append(gain)
+        require(math.isclose(min(by_view), float(row["min_relative_gain"]), abs_tol=1e-10),
+                f"{stage.name}: candidate bottleneck")
+        bucket[height] = min(by_view)
+    levels = set(protocol["candidate"]["offsets"])
+    require(levels == {0, -2, 2, -5, 5, -10, 10} and all(set(s) == levels for s in states.values()),
+            f"{stage.name}: incomplete height search")
+    identifiers = [int(row["center_id"]) for row in centers]
+    require(len(identifiers) == len(set(identifiers)) and set(states) == set(identifiers),
+            f"{stage.name}: center inventory")
     by_role = {role: {int(row["control_block"]): float(row["min_relative_gain"])
                       for row in blocks if row["role"] == role}
                for role in ("calibration", "heldout_check")}
@@ -130,6 +154,8 @@ def verify_real_window(stage):
     screened = {}
     for row in centers:
         score = min(float(row["FWD_relative_gain"]), float(row["BWD_relative_gain"]))
+        require(math.isclose(score, max(v for h,v in states[int(row["center_id"])].items() if h != 0),
+                             abs_tol=1e-10), f"{stage.name}: selected nonzero candidate")
         require(math.isclose(score, float(row["min_relative_gain"])), f"{stage.name}: bottleneck score")
         require((score > threshold) == (row["passes_two_view_threshold"] == "True"),
                 f"{stage.name}: screening flag at center {row['center_id']}")
@@ -147,35 +173,46 @@ def verify_real():
     require((n_migrated, len(screened_migrated)) == (234, 12), "stage 4B: migrated window center counts")
     require(f"{threshold_original:.3%}" == "9.246%" and f"{threshold_migrated:.4%}" == "0.1237%",
             "stage 4: README thresholds")
-    require(not features(original / "high_confidence_terrain_change.geojson") and
-            not features(migrated / "validated_high_confidence_patches.geojson"),
-            "stage 4: independently confirmed patch count")
-    patches = features(migrated / "screened_candidate_patches.geojson")
-    members = [(center, feature["properties"]["group"]) for feature in patches
-               for center in feature["properties"]["centers"]]
     table = read_csv(migrated / "screened_candidates_multisource.csv")
     manifest = read_json(migrated / "experiment_manifest.json")
-    require(len(members) == len(table) == manifest["screened_centers"] == 12 and
-            len(patches) == manifest["screened_patches"] == 8 and manifest["independently_confirmed_groups"] == 0,
-            "stage 4B: published center and patch counts")
-    require(set(members) == {(int(row["center_id"]), int(row["group"])) for row in table} and
-            set(screened_migrated) == {center for center, _ in members}, "stage 4B: CSV/GeoJSON membership")
+    membership = {int(row["center_id"]): int(row["group"]) for row in table}
+    require(len(membership) == len(table) == manifest["screened_centers"] == 12 and
+            len(set(membership.values())) == manifest["screened_patches"] == 8 and
+            manifest["independently_confirmed_groups"] == 0, "stage 4B: center and patch counts")
+    require(set(screened_migrated) == set(membership), "stage 4B: score/multisource CSV membership")
+    require(read_json(original / "experiment_manifest.json")["result"] == "no_candidate_above_real_control_threshold",
+            "stage 4: no reported detections")
     controls = read_csv(migrated / "control_support_ledger.csv")
     require(len(controls) == 45 and sum(row["eligible"] == "True" for row in controls) == 20,
             "stage 4B: control support ledger")
-    print(f"Stage 4: 0/56 screened at {threshold_original:.3%}. "
-          f"Stage 4B: 12/234 screened at {threshold_migrated:.4%}, 8 candidate patches, 0 independently confirmed.")
+    print(f"Stage 4 PASS | 0/56 screened at {threshold_original:.3%}")
+    print(f"Stage 4B PASS | 12/234 screened at {threshold_migrated:.4%}; 8 candidate patches, 0 independently confirmed")
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--mode", choices=("repo", "full-local"), default="repo")
+    parser.add_argument("--archive-root", type=Path, help="Research snapshot root containing outputs/ (full-local)")
+    parser.add_argument("--raw-root", type=Path, help="Optional parent of the original GF-7 scene directories (full-local)")
+    args = parser.parse_args()
+    if args.mode == "repo" and (args.archive_root or args.raw_root):
+        parser.error("--archive-root and --raw-root apply to --mode full-local")
     try:
+        public_integrity(DATA)
         verify_geometry()
         verify_single_epoch()
         verify_synthetic()
         verify_real()
-    except (OSError, KeyError, ValueError) as error:
-        print(f"Lightweight verification failed: {error}", file=sys.stderr)
+        verify_spatial(DATA)
+        if args.mode == "full-local":
+            root = args.archive_root or Path(os.environ.get("GF7_ARCHIVE_ROOT", DATA.parent / "reproduction" / "snapshot"))
+            if not (root / "outputs").is_dir():
+                raise ValueError("full-local requires --archive-root PATH with the original outputs/ or GF7_ARCHIVE_ROOT")
+            full_local(root, args.raw_root, DATA)
+    except (OSError, KeyError, TypeError, ValueError, ZeroDivisionError) as error:
+        print(f"Verification FAILED ({args.mode}): {error}", file=sys.stderr)
         return 1
+    print("Verification PASS (" + args.mode + ")")
     return 0
 
 
