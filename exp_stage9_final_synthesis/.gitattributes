@@ -1,0 +1,2 @@
+# Preserve original archive bytes; CR is part of a Windows line ending.
+* -text whitespace=trailing-space,space-before-tab,cr-at-eol

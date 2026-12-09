@@ -1,0 +1,22 @@
+{
+  "stage1_to_5b": {
+    "files": 340,
+    "hash": "69ce05ea1e91dc46f1df77a42f031ba47e555c46cd968b894bc9db88cdbf40b4"
+  },
+  "stage6": {
+    "files": 58,
+    "hash": "4749113e1643284811ce8358b14570aabc384d839132b45f00316133932ea821"
+  },
+  "stage6b": {
+    "files": 45,
+    "hash": "bb4b64e3a3dfd822fafda9fe695071fb7322a7433a85af24f8099c716f4978d8"
+  },
+  "stage7": {
+    "files": 116,
+    "hash": "d02a5dff3ead2bddac54e1aba62856f3dbea79b8c447c9e9b1c920d3aaadbb82"
+  },
+  "stage8": {
+    "files": 94,
+    "hash": "818ab6830f6a251046eeb183a17c195ab798c6592f5b4f7dda0df36c47f69d15"
+  }
+}

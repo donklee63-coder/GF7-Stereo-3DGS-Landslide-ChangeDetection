@@ -128,3 +128,7 @@ git push -u origin main
 ```
 
 `.gitignore` 按路径忽略原始栅格、点云、模型权重与本地产物。启用后的 Git 钩子在提交和推送时检查每个文件对象的实际字节数，拦截超过 20,000,000 字节的文件和受屏蔽的原始扩展名。 [Git 忽略规则](https://git-scm.com/docs/gitignore) · [Git 钩子](https://git-scm.com/docs/githooks)
+
+## 阶段 9 终局验证（2026-12-09）
+
+在干净克隆中运行 `python verify.py --mode repo`，会依次复算阶段 1–5B 及阶段 9。阶段 9 从压缩的分视向候选损失计算指标，无需原始栅格或 GPU。独立空间检验高程 RMSE 为 9.09 m，未通过 5 m 门槛；归档可复算性单独验收。源尺度抗混叠方案在两个受控坡位检出 10/10 次，在真实复活区给出 10 个待复核顺坡中心。[报告](exp_stage9_final_synthesis/REPORT_9.md) · [核心图](exp_stage9_final_synthesis/stage9_final_synthesis.png) · [总纲](FINAL_PROJECT_SUMMARY_2026-12-02.md)

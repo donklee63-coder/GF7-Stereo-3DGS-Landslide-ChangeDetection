@@ -1,0 +1,66 @@
+{
+  "source_sha256": {
+    "exp_stage8_native_geometry_2026-12-05_01/physical_camera_fit.json": "67243cc02febbf3d103c5d5472bc887e078fb18956cc87f7dcc83ecb68dfb7bb",
+    "exp_stage8_native_geometry_2026-12-05_01/collar_tracks.csv": "b6fa047d5f2b31d7918777b328e2f4cc1fb27dbdb8ad775ff55b3c80f0170a4e",
+    "exp_stage8_native_geometry_2026-12-05_01/collar_selection.npz": "6643788458662be6f58020aa3534587620d459d4690c200c259e176c3558ec39",
+    "exp_stage8_native_geometry_2026-12-05_01/candidate_dod_overlay_8.csv": "8a44ef5e08df8f635cda3e4003da9b047d41b35b5b27c77eeaecb26a09aef553",
+    "exp_stage8_native_geometry_2026-12-05_01/DoD_physical_T2_minus_T1.tif": "3b2b653fba5cdc04fd192c3750723893546443a77aae873bf966afe8b0739fab",
+    "exp_stage7_final_closure/centers_7.json": "25a38001257d910f75aacb3062758f8545fbd4ab7ac1a1e1ee7794036f5332ff",
+    "exp_stage7_final_closure/block_ownership.npy": "772f3f7374cea4805ef468889a798d775391acbd32f91e1db0e5a8a3e799dc01",
+    "exp_stage7_final_closure/new_block_camera_ownership.npz": "4aed6698ed794f826f94e2afc36cd148eb76020a3937bc2e5a0d3dc966c24c68",
+    "outputs/stage4b_aniangzhai_core_2026-11-30/radiometry.json": "e1643a021a85d8285689b79968ef221ad4177ca5ae5ce06c5b852aa749ea973c",
+    "outputs/stage4b_aniangzhai_core_2026-11-30/prepared_ground.npz": "5b47a0da69e23fd82e888bc11b0c2b4d52e70305163f122a7bda50a49eeadd14",
+    "outputs/stage4b_aniangzhai_core_2026-11-30/reconstruction/shared_final.pt": "495ab89da82575fb03ca3033c13b30113cd9ffd9d0213ddbe8cdf397c7d22e95",
+    "outputs/stage4b_aniangzhai_core_2026-11-30/reconstruction/prepare/dataset.npz": "f5ff61855d3f720582faac977ef85733074856d7c0142399035f0ba527831a92",
+    "outputs/stage4b_aniangzhai_core_2026-11-30/reconstruction/prepare/scene.json": "11d1270a709b9b740cdedefebe0bb78c67eef595e3908610822500e8b5558035",
+    "exp_stage6_decoupled/outputs/sites.json": "0818441e16decd3064e690a07da23f2e9a27160fe90517a4201c6b23c0ac8ceb",
+    "exp_stage6_decoupled/outputs/injections/T2_61395_+5m.npz": "daf1277af69932999798565aec0d687323886e91c02d8ec3ab54360fe0e9a111",
+    "exp_stage6_decoupled/outputs/injections/T2_61395_-5m.npz": "46214633160cab3e01e850510a682ec14c29cad0f22e1ed5170408497d6a73c2",
+    "exp_stage6_decoupled/outputs/injections/T2_61760_+5m.npz": "b0c33000c39f29120bd9961be631a6b16154567e83b94d61caabb5fa3c16398a",
+    "exp_stage6_decoupled/outputs/injections/T2_61760_-5m.npz": "705c0809cce1387268a67cadf1a1bb0588885066b4bc8b62b19272d82e565892",
+    "exp_stage6_decoupled/outputs/injections/unaltered_T2.npz": "60ed3b2c6d3de1ff97a46e9dc387d6344863163d171d1ad8aa216004191c10f4",
+    "exp_stage6b_geometry_limit/injections/T2_61395_+10m.npz": "1741f92409e611b008b534d76e5fac3046b140aff59eddd24c580c359cd2f234",
+    "exp_stage6b_geometry_limit/injections/T2_61395_-10m.npz": "f917b109ada536d6c2c3a8670759c58e46d41ee1b69d3457734654aac029cf1b",
+    "exp_stage6b_geometry_limit/injections/T2_61395_s10m.npz": "53b709f578b59a051b3406e6b64fb950bdc7df594af402bdb5d2006a92e7ef47",
+    "exp_stage6b_geometry_limit/injections/T2_61760_+10m.npz": "b8fc74e41630d8728a50c31f9c2d112b7787f52bf447208ad7841368951c7562",
+    "exp_stage6b_geometry_limit/injections/T2_61760_-10m.npz": "019642a790414ba0593360d0085b108f730194adff7ac4cea29062ed90c2eed3",
+    "exp_stage6b_geometry_limit/injections/T2_61760_s10m.npz": "3c48498c8c29910c188500c586fff70e5216f62c7a96dad9ff558c8490a8e37e",
+    "T1_FWDPAN/PAN": "474da62b0cc57c5bc029fedc1e68feafd193672b3df35e4978e96da1bc7553e0",
+    "T1_FWDPAN/RPC": "b12e9fbac75aae0b0139e2474ce6ed1a7703b95904d2ebe16a26e2c10bb17ead",
+    "T1_BWDPAN/PAN": "35ee82f20c2c7ec13ed920c567e64d465ed68ae13d3944f2293b91bf5147b310",
+    "T1_BWDPAN/RPC": "32ff4258f876d635dc63ced2cb1da03062fd48e573c8701c3090e6970cb82295",
+    "T2_FWDPAN/PAN": "e935e5a46b1fc5ace47fe5e83a69cc957ef01e7412e26ac90eac75eb30ce7501",
+    "T2_FWDPAN/RPC": "cb5c947ee22c6ff9933f3e6c12c58b323dee5b4cbe7c58b2ae038c2956e2b85a",
+    "T2_BWDPAN/PAN": "d057452105528bd6da4396e24f4d88ecac4ea3bc7ef6c2385e8cc31f7ae2bbaa",
+    "T2_BWDPAN/RPC": "682c0070f347ac92b60b58655eb7bb075b2727eac79853941b68b06604c35b52",
+    "reference_DEM": "f13b08022d01ef85535c7e38d7aba2169ce213a7044b8c3079a44829a48ec41c"
+  },
+  "prior_coeff": [
+    [
+      [
+        26.295269367734875,
+        6.563274236688284,
+        -5.1712506033515195
+      ],
+      [
+        141.1420563154404,
+        88.71592197527187,
+        -3.8671328964474756
+      ]
+    ],
+    [
+      [
+        32.357488480041674,
+        6.79770088230729,
+        -3.7660433724920734
+      ],
+      [
+        -23.73363639217642,
+        0.8436461556075999,
+        -0.7386691853282956
+      ]
+    ]
+  ],
+  "crs": "EPSG:32648",
+  "ellipsoidal_height": true
+}

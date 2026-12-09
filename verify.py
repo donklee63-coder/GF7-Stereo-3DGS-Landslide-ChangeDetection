@@ -1,4 +1,4 @@
-"""Validate the portable audit archive; see README for the full-local mode."""
+"""Validate the portable stage 1–5B and stage 9 audit archives."""
 import runpy
 from pathlib import Path
 

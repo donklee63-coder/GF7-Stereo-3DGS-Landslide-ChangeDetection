@@ -1,5 +1,6 @@
 """Recompute the public evidence checks using only Python's standard library."""
 
+import importlib.util
 import argparse
 import csv
 import os
@@ -204,6 +205,11 @@ def main():
         verify_synthetic()
         verify_real()
         verify_spatial(DATA)
+        source = DATA.parent / "exp_stage9_final_synthesis" / "audit9.py"
+        spec = importlib.util.spec_from_file_location("audit9", source)
+        validator = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(validator)
+        validator.verify()
         if args.mode == "full-local":
             root = args.archive_root or Path(os.environ.get("GF7_ARCHIVE_ROOT", DATA.parent / "reproduction" / "snapshot"))
             if not (root / "outputs").is_dir():

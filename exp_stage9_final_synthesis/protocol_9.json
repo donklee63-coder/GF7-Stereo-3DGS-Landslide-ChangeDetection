@@ -1,0 +1,53 @@
+{
+  "id": "S9-20261209-01",
+  "locked_before_stage9_outputs": true,
+  "geometry": {
+    "pool": "original 3 km collar, outside S8 exclusions",
+    "gate": "both epoch stereo ray RMS <=3.0 source px under frozen S8 prior, before fit; no threshold on across-epoch height",
+    "fit": "only archived fit-role passers, joint four-view robust S8 physical camera adjustment; fixed T2",
+    "test": "all surviving archived holdouts, no postfit pruning; additional corrected-camera mutual SIFT tracks in previously unused 250 m blocks with same S8 collar eligibility; cap 4 per block; report separately",
+    "fresh_minimum": [
+      12,
+      4
+    ],
+    "vertical_RMSE_limit_m": 5
+  },
+  "search": {
+    "camera": "S8 source-bias model recertified by S9 four-view QC refit; no 5B planar warp for T1 material colors",
+    "gaussians": 200000,
+    "scale": 384,
+    "loss": "Census",
+    "dead_px": 0.25,
+    "tau_px": 0.5,
+    "primary_weight": 0.8,
+    "score": "S7 weighted directional improvement and strong-view positive gate",
+    "cal_blocks": [
+      6,
+      98
+    ],
+    "threshold": "maximum eligible calibration null winner per motion, 1 percent if zero",
+    "cal_stable_min_px_per_view": 80,
+    "real_injection_min_px_per_view": 25,
+    "vertical_m": [
+      0,
+      -10,
+      -5,
+      -2,
+      2,
+      5,
+      10
+    ],
+    "slope_horizontal_m": [
+      0,
+      5,
+      10,
+      15
+    ],
+    "spatial": "predefined center plus four axial compass neighbors one 61-grid spacing (1000/61 m); require >=1 eligible independently scored neighbor over same redline with same sign; preserve center domain/block and mask; report unavailable neighborhoods, pre- and post-filter denominators",
+    "injections": "A/B actual T2 native warp archived S6/S6B: +5,-5,+10,-10 vertical and +10 horizontal downslope, paired targets; count misses as zero for unconditional MAE",
+    "controls": "10 frozen S7 blocks, block false alarm if any qualifying anchor, calibrated blocks excluded",
+    "real": "all 101 archived S7/S8 centers",
+    "overlay": "S8 independent stereo algorithm, shared GF7 images and camera lineage; DoD abs>=2 m, signed; S2 deltaNDVI <=-0.15; same observed domain with missing excluded"
+  },
+  "publication": "only lightweight portable source/evidence, no raw imagery; report uncertainty and failed gates."
+}
