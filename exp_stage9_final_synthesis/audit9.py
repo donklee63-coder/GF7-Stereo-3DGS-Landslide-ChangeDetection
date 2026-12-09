@@ -130,6 +130,18 @@ def calculate():
             ins.append(dict(arm=a,group=key,planned=len(val),valid=len(errs),pre_detected=pre_hits,post_detected=det,sign=sign,exact=exact,z_error=summarize(errs),s_error=summarize(es)))
     return dict(protocol_id="S9-20261209-01",geometry=g,independent_geometry_pass=g["fresh"]["kept"]>=12 and g["fresh"]["blocks"]>=4 and g["fresh"]["after_QC"]["RMSE"]<=5,
         thresholds=cuts,injection=ins,stable=blockstats,landslide=slides),dd
+def metrics_match(actual, expected):
+    """Allow only rounding at machine precision; counts and discrete decisions stay exact."""
+    if type(actual) is not type(expected):
+        return False
+    if isinstance(actual, dict):
+        return actual.keys() == expected.keys() and all(metrics_match(actual[k], expected[k]) for k in actual)
+    if isinstance(actual, list):
+        return len(actual) == len(expected) and all(metrics_match(x,y) for x,y in zip(actual,expected))
+    if isinstance(actual, float):
+        return math.isclose(actual,expected,rel_tol=1e-13,abs_tol=1e-13)
+    return actual == expected
+
 def verify():
     if read("input_receipt.json")["prior_coeff"] != read("camera9.json")["coeff"]:
         raise ValueError("Mismatch between S8 bias coefficients and the QC refit")
@@ -139,7 +151,7 @@ def verify():
         raise ValueError("Unexpected archived tie point table")
     expected=read("metrics_9.json");recalc,dd=calculate()
     # Normalize tuple/list representation without rounding.
-    if json.loads(json.dumps(recalc))!=expected:raise ValueError("Stage 9 metric mismatch")
+    if not metrics_match(json.loads(json.dumps(recalc)),expected):raise ValueError("Stage 9 metric mismatch")
     if read("freeze_before.json")!=read("freeze_after.json"):raise ValueError("historical manifests differ")
     for q in rows("sha256.csv"):
         if hashlib.sha256((D/q["file"]).read_bytes()).hexdigest()!=q["sha256"]:raise ValueError("Stage 9 integrity: "+q["file"])
