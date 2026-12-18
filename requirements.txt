@@ -1,0 +1,13 @@
+# verify.py needs only Python 3.11+ (standard library).
+# Research modules only. Match PyTorch and gsplat to your CUDA installation.
+numpy
+scipy
+opencv-python
+rasterio
+pyproj
+shapely>=2
+Pillow
+matplotlib
+laspy[lazrs]
+torch
+gsplat
