@@ -1,4 +1,4 @@
-# Only lightweight evidence and the five selected figures belong here.
+# Only lightweight evidence and explicitly approved figures belong here.
 **/local_data/
 **/outputs/
 **/exp_stage*/
@@ -68,3 +68,24 @@
 *token*
 .DS_Store
 Thumbs.db
+
+
+# SCI review figures
+!/figures/EVIDENCE.png
+!/figures/WUHAN_TRANSFER.png
+!/figures/RPC.png
+!/figures/HEIGHT.png
+!/figures/UNCERTAINTY.png
+*.bundle
+*.parquet
+*.onnx
+*.dmp
+*.part
+*.lock
+*.sqlite*
+*.raster
+*.db
+**/wh/
+**/round[0-9][0-9]/
+**/originals/
+**/runs/
